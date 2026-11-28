@@ -7688,11 +7688,17 @@
     ],
     "pie": "Dos locales, dólares y pesos: en cada cierre sumás a mano. Y esa suma es solo de las cajas: le falta lo que te deben y lo que debés.\n\nCada local con sus cajas y su cierre, y en Hoy, el patrimonio de toda la casa en un solo número: cajas, lo que te deben y lo que debés, en dólares (datos de ejemplo).\n\n¿Sumás a mano cada cierre?\n\nSomos un sistema de gestión para financieras y casas de cambio. No compramos ni vendemos divisas.\n\nComentá GANANCIA y te mostramos cómo se ve en la app.\n\n#casadecambio #controldecaja #pymesargentinas #trackearpro",
     "alt": "Reel de TrackeAR Pro, con voz en off y datos de ejemplo: Dos locales, un solo número.",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18106472612042382",
+      "permalink": "https://www.instagram.com/reel/DgSomoqBolW/",
+      "publicado_en": "2026-11-28T13:01:02-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": "media/2026-11-28_reel-dos-locales/portada.jpg",
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-11-28_reel-dos-locales"
+    "origen": "2026-10-07/feed-extra/2026-11-28_reel-dos-locales",
+    "contenedor": "17915125512665550"
   },
   {
     "id": "2026-11-28_h1",
@@ -7703,13 +7709,19 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "17893088400687355",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4040475379303377125",
+      "publicado_en": "2026-11-28T13:10:31-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 1,
     "texto": "",
-    "depende_de": "2026-11-28_reel-dos-locales"
+    "depende_de": "2026-11-28_reel-dos-locales",
+    "contenedor": "17915127798665550"
   }
 ]
