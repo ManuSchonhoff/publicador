@@ -7616,11 +7616,17 @@
       "Placa con formato de post de X de @trackearpro: Cuánto ganó desde las 00:00, en dólares.",
       "Placa con formato de post de X de @trackearpro: En TrackeAR Pro, el patrimonio, la ganancia del día y lo que requiere atención están en la primera pantalla. Probalo 7 días gratis: el link está en el perfil."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18133430779891628",
+      "permalink": "https://www.instagram.com/p/DgxwDaZGIjX/",
+      "publicado_en": "2026-12-10T15:02:12-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-11-20_xpost-apenas-abris"
+    "origen": "2026-10-07/feed-extra/2026-11-20_xpost-apenas-abris",
+    "contenedor": "17917155756665550"
   },
   {
     "id": "2026-11-20_h3",
@@ -7631,14 +7637,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18158609590483509",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4049233593968305205",
+      "publicado_en": "2026-12-10T15:11:33-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 3,
     "texto": "",
-    "depende_de": "2026-11-20_xpost-apenas-abris"
+    "depende_de": "2026-11-20_xpost-apenas-abris",
+    "contenedor": "17917156443665550"
   },
   {
     "id": "2026-11-23_reel-me-olvide-400",
