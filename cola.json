@@ -7653,6 +7653,124 @@
     "contenedor": "17917156443665550"
   },
   {
+    "id": "2026-12-11_viral-vendiste-y-ganaste",
+    "fecha_hora": "2026-12-11T08:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-11_viral-vendiste-y-ganaste/p01.jpg",
+      "media/2026-12-11_viral-vendiste-y-ganaste/p02.jpg",
+      "media/2026-12-11_viral-vendiste-y-ganaste/p03.jpg",
+      "media/2026-12-11_viral-vendiste-y-ganaste/p04.jpg",
+      "media/2026-12-11_viral-vendiste-y-ganaste/p05.jpg",
+      "media/2026-12-11_viral-vendiste-y-ganaste/p06.jpg",
+      "media/2026-12-11_viral-vendiste-y-ganaste/p07.jpg",
+      "media/2026-12-11_viral-vendiste-y-ganaste/p08.jpg",
+      "media/2026-12-11_viral-vendiste-y-ganaste/p09.jpg"
+    ],
+    "pie": "Tenés US$ 5.000 menos en la caja de dólares y ganaste. Vendiste US$ 5.000 a 1.565 con la referencia en 1.550: la caja de dólares bajó, pero la de pesos subió más (datos de ejemplo).\n\nEn TrackeAR Pro la ganancia del día pasa todas las cajas a dólares y las compara contra la foto de las 00:00.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nGuardalo para el cierre.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una casa de cambio Tenés US$ 5.000 menos en la caja. Y ganaste.",
+      "La caja de dólares bajó. La de pesos subió más. Mirar una sola caja te da el número equivocado.",
+      "¿Cuánto ganaste, entonces? La cuenta está en la placa 6",
+      "La caja de dólares, sola: A las 00:00 US$ 20.000,00 Ahora US$ 15.000,00 Diferencia − US$ 5.000,00",
+      "Parece un mal día.",
+      "Todo a dólares, contra la foto de las 00:00. A las 00:00: US$ 20.000 y $ 15.500.000. Vendiste US$ 5.000 a 1.565. Dólares US$ 15.000,00 $ 23.325.000 a 1.550 US$ 15.048,39 Foto de las 00:00 − US$ 30.000,00 Ganancia de hoy + US$ 48,39",
+      "Una caja sola no dice cuánto ganaste.",
+      "¿Mirás la ganancia en la caja de dólares? Sí, en esa No, en todas juntas Contestá SÍ o NO en los comentarios.",
+      "Guardalo para el cierre. 7 días gratis · link en el perfil Y mirá todas tus cajas juntas, en dólares."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-11_viral-vendiste-y-ganaste"
+  },
+  {
+    "id": "2026-12-11_h1",
+    "fecha_hora": "2026-12-11T08:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-11_h1/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 1,
+    "texto": "Nuevo en el perfil. Tenés US$ 5.000 menos en la caja. Y ganaste.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-11_viral-vendiste-y-ganaste"
+  },
+  {
+    "id": "2026-12-11_h5",
+    "fecha_hora": "2026-12-11T10:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-11_h5/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 5,
+    "texto": "¿Mirás la ganancia en la caja de dólares? Sí, en esa / No, en todas juntas. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-11_viral-vendiste-y-ganaste"
+  },
+  {
+    "id": "2026-12-11_xpost-operaciones-del-mostrador",
+    "fecha_hora": "2026-12-11T11:00:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-11_xpost-operaciones-del-mostrador/p01.jpg",
+      "media/2026-12-11_xpost-operaciones-del-mostrador/p02.jpg",
+      "media/2026-12-11_xpost-operaciones-del-mostrador/p03.jpg",
+      "media/2026-12-11_xpost-operaciones-del-mostrador/p04.jpg",
+      "media/2026-12-11_xpost-operaciones-del-mostrador/p05.jpg",
+      "media/2026-12-11_xpost-operaciones-del-mostrador/p06.jpg",
+      "media/2026-12-11_xpost-operaciones-del-mostrador/p07.jpg",
+      "media/2026-12-11_xpost-operaciones-del-mostrador/p08.jpg"
+    ],
+    "pie": "Operaciones de una casa de cambio que un sistema contable no entiende. ¿Cuál le falta al tuyo?\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Placa con formato de post de X de @trackearpro: Operaciones de una casa de cambio que un sistema contable no entiende:",
+      "Placa con formato de post de X de @trackearpro: El canje de billetes, con su comisión.",
+      "Placa con formato de post de X de @trackearpro: La entrega en otra plaza.",
+      "Placa con formato de post de X de @trackearpro: La transferencia con el exterior.",
+      "Placa con formato de post de X de @trackearpro: El rulo de varias patas.",
+      "Placa con formato de post de X de @trackearpro: Y la cuenta que ninguno hace:",
+      "Placa con formato de post de X de @trackearpro: La ganancia del día, en dólares, contra la foto de las 00:00.",
+      "Placa con formato de post de X de @trackearpro: TrackeAR Pro habla como tu mostrador: no adaptás tu operatoria a un plan de cuentas. Probalo 7 días gratis: el link está en el perfil."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-11_xpost-operaciones-del-mostrador"
+  },
+  {
+    "id": "2026-12-11_h2",
+    "fecha_hora": "2026-12-11T11:10:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-11_h2/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 2,
+    "texto": "Nuevo en el perfil. Operaciones de una casa de cambio que un sistema contable no entiende. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-11_xpost-operaciones-del-mostrador"
+  },
+  {
     "id": "2026-11-23_reel-me-olvide-400",
     "fecha_hora": "2026-12-11T13:00:00-03:00",
     "tipo": "reel",
@@ -7686,6 +7804,244 @@
     "depende_de": "2026-11-23_reel-me-olvide-400"
   },
   {
+    "id": "2026-12-11_viral-entrega-en-otra-plaza",
+    "fecha_hora": "2026-12-11T15:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-11_viral-entrega-en-otra-plaza/p01.jpg",
+      "media/2026-12-11_viral-entrega-en-otra-plaza/p02.jpg",
+      "media/2026-12-11_viral-entrega-en-otra-plaza/p03.jpg",
+      "media/2026-12-11_viral-entrega-en-otra-plaza/p04.jpg",
+      "media/2026-12-11_viral-entrega-en-otra-plaza/p05.jpg",
+      "media/2026-12-11_viral-entrega-en-otra-plaza/p06.jpg",
+      "media/2026-12-11_viral-entrega-en-otra-plaza/p07.jpg",
+      "media/2026-12-11_viral-entrega-en-otra-plaza/p08.jpg",
+      "media/2026-12-11_viral-entrega-en-otra-plaza/p09.jpg"
+    ],
+    "pie": "Te dejó los pesos y los dólares los retira en otra plaza. Hasta que entregás, esos $ 7.750.000 no son ganancia: son US$ 5.000 que le debés al cliente (datos de ejemplo).\n\nEn TrackeAR Pro las entregas en otra plaza son una operación más, y lo que falta entregar entra en lo que debés hasta que se entrega.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nGuardalo para el cierre.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una casa de cambio Te dejó los pesos. Los dólares los retira en otra plaza.",
+      "Hasta que entregás, esos pesos no son ganancia. Son lo que le debés al cliente.",
+      "¿Cuánto cambió tu patrimonio? La cuenta está en la placa 6",
+      "En la planilla, al cierre: La entrega está anotada en otro lado. Concepto Pesos Entró a la caja 7.750.000 Dólares a entregar ?",
+      "Y el día parece buenísimo.",
+      "Lo pendiente entra en lo que debés. US$ 5.000 a 1.550, la referencia. Pesos que entraron + US$ 5.000,00 Dólares a entregar − US$ 5.000,00 Cambio en tu patrimonio US$ 0,00",
+      "Hasta que entregás, debés.",
+      "¿Tus entregas pendientes restan hasta que se hacen? Sí, siempre No, las anoto aparte Contestá SÍ o NO en los comentarios.",
+      "Guardalo para el cierre. 7 días gratis · link en el perfil Y que lo pendiente no te infle el día."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-11_viral-entrega-en-otra-plaza"
+  },
+  {
+    "id": "2026-12-11_h3",
+    "fecha_hora": "2026-12-11T15:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-11_h3/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 3,
+    "texto": "Nuevo en el perfil. Te dejó los pesos. Los dólares los retira en otra plaza.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-11_viral-entrega-en-otra-plaza"
+  },
+  {
+    "id": "2026-12-11_h6",
+    "fecha_hora": "2026-12-11T18:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-11_h6/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 6,
+    "texto": "¿Tus entregas pendientes restan hasta que se hacen? Sí, siempre / No, las anoto aparte. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-11_viral-entrega-en-otra-plaza"
+  },
+  {
+    "id": "2026-12-11_viral-lo-hizo-un-dueno",
+    "fecha_hora": "2026-12-11T20:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-11_viral-lo-hizo-un-dueno/p01.jpg",
+      "media/2026-12-11_viral-lo-hizo-un-dueno/p02.jpg",
+      "media/2026-12-11_viral-lo-hizo-un-dueno/p03.jpg",
+      "media/2026-12-11_viral-lo-hizo-un-dueno/p04.jpg",
+      "media/2026-12-11_viral-lo-hizo-un-dueno/p05.jpg",
+      "media/2026-12-11_viral-lo-hizo-un-dueno/p06.jpg",
+      "media/2026-12-11_viral-lo-hizo-un-dueno/p07.jpg",
+      "media/2026-12-11_viral-lo-hizo-un-dueno/p08.jpg",
+      "media/2026-12-11_viral-lo-hizo-un-dueno/p09.jpg"
+    ],
+    "pie": "Lo hizo un dueño de financiera para la suya. No salió de una consultora: salió del mostrador.\n\nTrackeAR Pro está hecho para financieras, casas de cambio y mesas de dinero de la Argentina, no es un sistema contable genérico: cargás cambio, cheques y préstamos, y ves la ganancia real del día, en dólares. Ahora es para la tuya.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Para dueños de financieras y casas de cambio Lo hizo un dueño de financiera para la suya.",
+      "No salió de una consultora. Salió del mostrador.",
+      "¿Qué no resuelve una planilla? Lo ves en la placa 4",
+      "Lo que una planilla no resuelve: Cuánto ganaste hoy, en dólares Quién tocó qué Cheques sumados a la caja Un cierre que depende de una persona",
+      "Así que lo armó.",
+      "Hecho para el mostrador argentino. Cambio, cheques, préstamos y cuentas corrientes, con historial. Un sistema contable genérico Te hace adaptar tu operatoria a un plan de cuentas. TrackeAR Pro Habla como tu mostrador.",
+      "Ahora es para la tuya.",
+      "¿Hoy cerrás con planilla? Sí, con planilla No, con un sistema Contestá SÍ o NO en los comentarios.",
+      "Probalo 7 días gratis. El link está en el perfil. 7 días gratis · link en el perfil 7 días gratis, con todas las funciones."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-11_viral-lo-hizo-un-dueno"
+  },
+  {
+    "id": "2026-12-11_h4",
+    "fecha_hora": "2026-12-11T20:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-11_h4/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 4,
+    "texto": "Nuevo en el perfil. Lo hizo un dueño de financiera para la suya.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-11_viral-lo-hizo-un-dueno"
+  },
+  {
+    "id": "2026-12-12_viral-compra-cargada-como-venta",
+    "fecha_hora": "2026-12-12T08:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-12_viral-compra-cargada-como-venta/p01.jpg",
+      "media/2026-12-12_viral-compra-cargada-como-venta/p02.jpg",
+      "media/2026-12-12_viral-compra-cargada-como-venta/p03.jpg",
+      "media/2026-12-12_viral-compra-cargada-como-venta/p04.jpg",
+      "media/2026-12-12_viral-compra-cargada-como-venta/p05.jpg",
+      "media/2026-12-12_viral-compra-cargada-como-venta/p06.jpg",
+      "media/2026-12-12_viral-compra-cargada-como-venta/p07.jpg",
+      "media/2026-12-12_viral-compra-cargada-como-venta/p08.jpg",
+      "media/2026-12-12_viral-compra-cargada-como-venta/p09.jpg"
+    ],
+    "pie": "Cargó una compra como venta: US$ 2.000 al revés. La caja de dólares bajó cuando tenía que subir, y la diferencia de US$ 4.000 aparece recién en el arqueo (datos de ejemplo).\n\nEn TrackeAR Pro, antes de confirmar, “Lo que va a pasar” muestra qué caja sube, cuál baja y cómo queda contra la referencia.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nMandáselo a tu encargado.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una casa de cambio Cargó una compra como venta. US$ 2.000 al revés.",
+      "La caja de dólares bajó cuando tenía que subir. Y la diferencia aparece recién en el arqueo.",
+      "¿Se puede ver antes de confirmar? Lo ves en la placa 6",
+      "Lo que entró y lo que se cargó: Entró al local + US$ 2.000,00 Se cargó − US$ 2.000,00 Diferencia en la caja US$ 4.000,00",
+      "Y nadie lo vio hasta el cierre.",
+      "Antes de confirmar: Lo que va a pasar. Qué caja sube y cuál baja, a la vista. Entra a Caja USD + 2.000,00 Sale de Caja ARS − 3.100.000,00",
+      "Si algo está al revés, se ve antes.",
+      "¿Tu cajero ve cómo quedan las cajas antes de confirmar? Sí, antes No, después Contestá SÍ o NO en los comentarios.",
+      "Mandáselo a tu encargado. 7 días gratis · link en el perfil Y mirá cómo quedan las cajas antes de confirmar."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-12_viral-compra-cargada-como-venta"
+  },
+  {
+    "id": "2026-12-12_h1",
+    "fecha_hora": "2026-12-12T08:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-12_h1/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 1,
+    "texto": "Nuevo en el perfil. Cargó una compra como venta. US$ 2.000 al revés.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-12_viral-compra-cargada-como-venta"
+  },
+  {
+    "id": "2026-12-12_h5",
+    "fecha_hora": "2026-12-12T10:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-12_h5/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 5,
+    "texto": "¿Tu cajero ve cómo quedan las cajas antes de confirmar? Sí, antes / No, después. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-12_viral-compra-cargada-como-venta"
+  },
+  {
+    "id": "2026-12-12_xpost-cosas-a-mano",
+    "fecha_hora": "2026-12-12T11:00:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-12_xpost-cosas-a-mano/p01.jpg",
+      "media/2026-12-12_xpost-cosas-a-mano/p02.jpg",
+      "media/2026-12-12_xpost-cosas-a-mano/p03.jpg",
+      "media/2026-12-12_xpost-cosas-a-mano/p04.jpg",
+      "media/2026-12-12_xpost-cosas-a-mano/p05.jpg",
+      "media/2026-12-12_xpost-cosas-a-mano/p06.jpg",
+      "media/2026-12-12_xpost-cosas-a-mano/p07.jpg",
+      "media/2026-12-12_xpost-cosas-a-mano/p08.jpg"
+    ],
+    "pie": "Cosas que el dueño de una financiera no tendría que hacer a mano. ¿Cuál hacés vos todavía?\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Placa con formato de post de X de @trackearpro: Cosas que el dueño de una financiera no tendría que hacer a mano:",
+      "Placa con formato de post de X de @trackearpro: Pasar cada caja a dólares.",
+      "Placa con formato de post de X de @trackearpro: Calcular la mora de cada cuota.",
+      "Placa con formato de post de X de @trackearpro: Acordarse de lo que vence hoy.",
+      "Placa con formato de post de X de @trackearpro: Sacar la comisión de cada referido.",
+      "Placa con formato de post de X de @trackearpro: Y la que más tiempo le lleva:",
+      "Placa con formato de post de X de @trackearpro: Saber cuánto ganó hoy.",
+      "Placa con formato de post de X de @trackearpro: En TrackeAR Pro todo eso lo hace la app, a medida que se carga. Probalo 7 días gratis: el link está en el perfil."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-12_xpost-cosas-a-mano"
+  },
+  {
+    "id": "2026-12-12_h2",
+    "fecha_hora": "2026-12-12T11:10:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-12_h2/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 2,
+    "texto": "Nuevo en el perfil. Cosas que el dueño de una financiera no tendría que hacer a mano. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-12_xpost-cosas-a-mano"
+  },
+  {
     "id": "2026-11-26_reel-tres-dias-afuera",
     "fecha_hora": "2026-12-12T13:00:00-03:00",
     "tipo": "reel",
@@ -7717,5 +8073,1315 @@
     "orden": 1,
     "texto": "",
     "depende_de": "2026-11-26_reel-tres-dias-afuera"
+  },
+  {
+    "id": "2026-12-12_viral-cuatro-clientes-tres-monedas",
+    "fecha_hora": "2026-12-12T15:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-12_viral-cuatro-clientes-tres-monedas/p01.jpg",
+      "media/2026-12-12_viral-cuatro-clientes-tres-monedas/p02.jpg",
+      "media/2026-12-12_viral-cuatro-clientes-tres-monedas/p03.jpg",
+      "media/2026-12-12_viral-cuatro-clientes-tres-monedas/p04.jpg",
+      "media/2026-12-12_viral-cuatro-clientes-tres-monedas/p05.jpg",
+      "media/2026-12-12_viral-cuatro-clientes-tres-monedas/p06.jpg",
+      "media/2026-12-12_viral-cuatro-clientes-tres-monedas/p07.jpg",
+      "media/2026-12-12_viral-cuatro-clientes-tres-monedas/p08.jpg",
+      "media/2026-12-12_viral-cuatro-clientes-tres-monedas/p09.jpg"
+    ],
+    "pie": "Te deben cuatro clientes, en tres monedas. Pesos, dólares y euros, cada uno en su fila, y sumarlos a ojo da cualquier número.\n\nEn TrackeAR Pro cada cliente tiene su ficha y su estado de cuenta, y lo que te deben se pasa a dólares y suma a tu patrimonio neto. En el ejemplo: US$ 4.434,00 (datos de ejemplo).\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nGuardalo para el cierre.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una financiera Te deben cuatro clientes, en tres monedas.",
+      "Pesos, dólares y euros, cada uno en su fila. Sumarlos a ojo da cualquier número.",
+      "¿Cuánto te deben, en dólares? La cuenta está en la placa 6",
+      "Lo que te deben, en la planilla: Cliente Debe Paula Ferrari $ 2.480.000 Esteban Ruiz US$ 1.250 Tomás Ibarra $ 930.000 Lucía Benítez EUR 800",
+      "Y el total no lo sabe nadie.",
+      "Todo a dólares, cliente por cliente. Pesos a 1.550, euros a 1,23. Paula Ferrari US$ 1.600,00 Esteban Ruiz US$ 1.250,00 Tomás Ibarra US$ 600,00 Lucía Benítez US$ 984,00 Te deben US$ 4.434,00",
+      "Y entra en tu patrimonio neto.",
+      "¿Sabés cuánto te deben en total, en dólares? Sí, al centavo No, tendría que sumar Contestá SÍ o NO en los comentarios.",
+      "Guardalo para el cierre. 7 días gratis · link en el perfil Y mirá cuánto te deben, en dólares."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-12_viral-cuatro-clientes-tres-monedas"
+  },
+  {
+    "id": "2026-12-12_h3",
+    "fecha_hora": "2026-12-12T15:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-12_h3/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 3,
+    "texto": "Nuevo en el perfil. Te deben cuatro clientes, en tres monedas.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-12_viral-cuatro-clientes-tres-monedas"
+  },
+  {
+    "id": "2026-12-12_h6",
+    "fecha_hora": "2026-12-12T18:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-12_h6/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 6,
+    "texto": "¿Sabés cuánto te deben en total, en dólares? Sí, al centavo / No, tendría que sumar. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-12_viral-cuatro-clientes-tres-monedas"
+  },
+  {
+    "id": "2026-12-12_viral-prestamo-frances-aleman",
+    "fecha_hora": "2026-12-12T20:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-12_viral-prestamo-frances-aleman/p01.jpg",
+      "media/2026-12-12_viral-prestamo-frances-aleman/p02.jpg",
+      "media/2026-12-12_viral-prestamo-frances-aleman/p03.jpg",
+      "media/2026-12-12_viral-prestamo-frances-aleman/p04.jpg",
+      "media/2026-12-12_viral-prestamo-frances-aleman/p05.jpg",
+      "media/2026-12-12_viral-prestamo-frances-aleman/p06.jpg",
+      "media/2026-12-12_viral-prestamo-frances-aleman/p07.jpg",
+      "media/2026-12-12_viral-prestamo-frances-aleman/p08.jpg",
+      "media/2026-12-12_viral-prestamo-frances-aleman/p09.jpg"
+    ],
+    "pie": "US$ 8.400 en 3 cuotas al 5 % mensual. En sistema francés la cuota es fija, de US$ 3.084,55, y el interés total es US$ 853,65. En alemán la cuota baja, de US$ 3.220 a US$ 2.940, y el interés total es US$ 840 (datos de ejemplo).\n\nEn TrackeAR Pro los préstamos van en sistema francés, alemán o al vencimiento, con sus cuotas y mora automática.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nMandáselo a tu socio.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una financiera US$ 8.400 en 3 cuotas. ¿Fija o que baje?",
+      "El capital que vuelve es el mismo. Cambian la cuota y el interés total.",
+      "¿Cuál te deja más interés? La cuenta está en las placas 4 y 6",
+      "Sistema francés: cuota fija. 5 % mensual, sobre el saldo. Cuota 1 US$ 3.084,55 Cuota 2 US$ 3.084,55 Cuota 3 US$ 3.084,55 Intereses US$ 853,65",
+      "Ahora, la misma plata en alemán.",
+      "Sistema alemán: la cuota baja. Mismo capital cada mes, interés sobre el saldo. Cuota 1 US$ 3.220,00 Cuota 2 US$ 3.080,00 Cuota 3 US$ 2.940,00 Intereses US$ 840,00",
+      "En TrackeAR Pro elegís el sistema de cada préstamo.",
+      "¿Cómo prestás en tu financiera? Cuota fija Cuota que baja Contestá en los comentarios.",
+      "Mandáselo a tu socio. 7 días gratis · link en el perfil Y que las cuotas y la mora se calculen solas."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-12_viral-prestamo-frances-aleman"
+  },
+  {
+    "id": "2026-12-12_h4",
+    "fecha_hora": "2026-12-12T20:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-12_h4/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 4,
+    "texto": "Nuevo en el perfil. US$ 8.400 en 3 cuotas. ¿Fija o que baje?. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-12_viral-prestamo-frances-aleman"
+  },
+  {
+    "id": "2026-12-13_viral-deuda-en-pesos",
+    "fecha_hora": "2026-12-13T08:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-13_viral-deuda-en-pesos/p01.jpg",
+      "media/2026-12-13_viral-deuda-en-pesos/p02.jpg",
+      "media/2026-12-13_viral-deuda-en-pesos/p03.jpg",
+      "media/2026-12-13_viral-deuda-en-pesos/p04.jpg",
+      "media/2026-12-13_viral-deuda-en-pesos/p05.jpg",
+      "media/2026-12-13_viral-deuda-en-pesos/p06.jpg",
+      "media/2026-12-13_viral-deuda-en-pesos/p07.jpg",
+      "media/2026-12-13_viral-deuda-en-pesos/p08.jpg",
+      "media/2026-12-13_viral-deuda-en-pesos/p09.jpg"
+    ],
+    "pie": "Le debés $ 6.200.000 a un cliente y el dólar pasó de 1.550 a 1.600. En pesos la deuda es la misma, pero en dólares bajó de US$ 4.000,00 a US$ 3.875,00: tu patrimonio subió US$ 125,00 sin operar (datos de ejemplo). No es un pronóstico: es la cuenta.\n\nEn TrackeAR Pro el patrimonio neto pasa a dólares tus cajas, lo que te deben y lo que debés.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nGuardalo para el cierre.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una financiera Le debés pesos a un cliente. Y el dólar subió.",
+      "Una deuda en pesos, medida en dólares, también se mueve. Y cambia tu patrimonio sin que operes.",
+      "¿Te favorece o te perjudica? La cuenta está en la placa 6",
+      "En la planilla, la deuda no cambió: Concepto Pesos Le debés a Martín Ríos 6.200.000 En dólares ?",
+      "En pesos, es la misma.",
+      "En dólares, la deuda bajó. A 1.550 US$ 4.000,00 A 1.600 US$ 3.875,00 Tu patrimonio + US$ 125,00",
+      "Si los pesos te los deben a vos, es al revés.",
+      "¿Mirás tus deudas en pesos en dólares? Sí, todos los días No, solo en pesos Contestá SÍ o NO en los comentarios.",
+      "Guardalo para el cierre. 7 días gratis · link en el perfil Y mirá lo que debés, en dólares."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-13_viral-deuda-en-pesos"
+  },
+  {
+    "id": "2026-12-13_h1",
+    "fecha_hora": "2026-12-13T08:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-13_h1/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 1,
+    "texto": "Nuevo en el perfil. Le debés pesos a un cliente. Y el dólar subió.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-13_viral-deuda-en-pesos"
+  },
+  {
+    "id": "2026-12-13_h5",
+    "fecha_hora": "2026-12-13T10:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-13_h5/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 5,
+    "texto": "¿Mirás tus deudas en pesos en dólares? Sí, todos los días / No, solo en pesos. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-13_viral-deuda-en-pesos"
+  },
+  {
+    "id": "2026-12-13_xpost-mesa-de-dinero",
+    "fecha_hora": "2026-12-13T11:00:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-13_xpost-mesa-de-dinero/p01.jpg",
+      "media/2026-12-13_xpost-mesa-de-dinero/p02.jpg",
+      "media/2026-12-13_xpost-mesa-de-dinero/p03.jpg",
+      "media/2026-12-13_xpost-mesa-de-dinero/p04.jpg",
+      "media/2026-12-13_xpost-mesa-de-dinero/p05.jpg",
+      "media/2026-12-13_xpost-mesa-de-dinero/p06.jpg",
+      "media/2026-12-13_xpost-mesa-de-dinero/p07.jpg",
+      "media/2026-12-13_xpost-mesa-de-dinero/p08.jpg"
+    ],
+    "pie": "Si tenés una mesa de dinero o una financiera, esto te suena. ¿Cuál te pasa más?\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Placa con formato de post de X de @trackearpro: Si tenés una mesa de dinero o una financiera, esto te suena:",
+      "Placa con formato de post de X de @trackearpro: Varias contrapartes, cada una con su saldo.",
+      "Placa con formato de post de X de @trackearpro: Pendientes que vencen hoy.",
+      "Placa con formato de post de X de @trackearpro: Pesos, dólares y otras monedas, todo el día.",
+      "Placa con formato de post de X de @trackearpro: Un rulo con varias patas.",
+      "Placa con formato de post de X de @trackearpro: Y la pregunta de siempre:",
+      "Placa con formato de post de X de @trackearpro: ¿Cuánto ganamos hoy, en dólares?",
+      "Placa con formato de post de X de @trackearpro: TrackeAR Pro está hecho para financieras, casas de cambio y mesas de dinero de la Argentina. Probalo 7 días gratis: el link está en el perfil."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-13_xpost-mesa-de-dinero"
+  },
+  {
+    "id": "2026-12-13_h2",
+    "fecha_hora": "2026-12-13T11:10:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-13_h2/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 2,
+    "texto": "Nuevo en el perfil. Si tenés una mesa de dinero o una financiera, esto te suena. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-13_xpost-mesa-de-dinero"
+  },
+  {
+    "id": "2026-12-13_viral-faltante-mismo-turno",
+    "fecha_hora": "2026-12-13T15:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-13_viral-faltante-mismo-turno/p01.jpg",
+      "media/2026-12-13_viral-faltante-mismo-turno/p02.jpg",
+      "media/2026-12-13_viral-faltante-mismo-turno/p03.jpg",
+      "media/2026-12-13_viral-faltante-mismo-turno/p04.jpg",
+      "media/2026-12-13_viral-faltante-mismo-turno/p05.jpg",
+      "media/2026-12-13_viral-faltante-mismo-turno/p06.jpg",
+      "media/2026-12-13_viral-faltante-mismo-turno/p07.jpg",
+      "media/2026-12-13_viral-faltante-mismo-turno/p08.jpg",
+      "media/2026-12-13_viral-faltante-mismo-turno/p09.jpg"
+    ],
+    "pie": "Faltan $ 20.400, otra vez en el mismo turno. Un faltante suelto puede ser un error, pero tres en el mismo turno ya no son casualidad (datos de ejemplo).\n\nEn TrackeAR Pro el arqueo de cada caja queda firmado por quien lo hace, y los faltantes y sobrantes quedan en Resultados, mes por mes.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nMandáselo a tu encargado.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una financiera o casa de cambio Faltan $ 20.400. Otra vez en el mismo turno.",
+      "Un faltante suelto puede ser un error. Tres en el mismo turno ya no son casualidad.",
+      "¿Cómo lo verías a tiempo? Lo ves en la placa 6",
+      "Lo que queda en la planilla: Se acomoda la caja Nadie anota quién contó El faltante se pierde en el mes",
+      "Y se vuelve a repetir.",
+      "Cada arqueo, firmado por quien lo hace. Arqueo 1 · Kevin Salas − $ 20.400 Arqueo 2 · Kevin Salas − $ 18.900 Arqueo 3 · Kevin Salas − $ 21.300",
+      "Los faltantes van a Resultados, mes por mes.",
+      "¿Sabés quién firmó cada arqueo de este mes? Sí, uno por uno No, no queda anotado Contestá SÍ o NO en los comentarios.",
+      "Mandáselo a tu encargado. 7 días gratis · link en el perfil Y mirá quién firmó cada arqueo."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-13_viral-faltante-mismo-turno"
+  },
+  {
+    "id": "2026-12-13_h3",
+    "fecha_hora": "2026-12-13T15:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-13_h3/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 3,
+    "texto": "Nuevo en el perfil. Faltan $ 20.400. Otra vez en el mismo turno.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-13_viral-faltante-mismo-turno"
+  },
+  {
+    "id": "2026-12-13_h6",
+    "fecha_hora": "2026-12-13T18:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-13_h6/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 6,
+    "texto": "¿Sabés quién firmó cada arqueo de este mes? Sí, uno por uno / No, no queda anotado. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-13_viral-faltante-mismo-turno"
+  },
+  {
+    "id": "2026-12-13_viral-planilla-en-paralelo",
+    "fecha_hora": "2026-12-13T20:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-13_viral-planilla-en-paralelo/p01.jpg",
+      "media/2026-12-13_viral-planilla-en-paralelo/p02.jpg",
+      "media/2026-12-13_viral-planilla-en-paralelo/p03.jpg",
+      "media/2026-12-13_viral-planilla-en-paralelo/p04.jpg",
+      "media/2026-12-13_viral-planilla-en-paralelo/p05.jpg",
+      "media/2026-12-13_viral-planilla-en-paralelo/p06.jpg",
+      "media/2026-12-13_viral-planilla-en-paralelo/p07.jpg",
+      "media/2026-12-13_viral-planilla-en-paralelo/p08.jpg",
+      "media/2026-12-13_viral-planilla-en-paralelo/p09.jpg"
+    ],
+    "pie": "“No quiero largar la planilla de un día para el otro.” Tiene sentido, y no hace falta.\n\nEn TrackeAR Pro pasás tus datos con plantillas de Excel, las operaciones se exportan en ese mismo formato y se vuelven a importar, y si querés seguís con la planilla en paralelo. Antes de importar ves cada fila, y las que tienen errores no entran.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una financiera o casa de cambio “No quiero largar la planilla de un día para el otro.”",
+      "Tiene sentido. Es lo que conocés y lo que usás hoy. No hace falta largarla.",
+      "¿Cómo se usan las dos a la vez? Lo ves en la placa 6",
+      "Lo que da miedo de cambiar: Cargar todo de nuevo Perder lo que ya tenés Que el equipo no se adapte",
+      "Ninguna de esas pasa de golpe.",
+      "Tu planilla, de ida y vuelta. Pasás tus datos con plantillas de Excel Exportás las operaciones en ese formato Si querés, seguís con la planilla en paralelo",
+      "Y antes de importar, ves cada fila.",
+      "¿Probarías un sistema con la planilla en paralelo? Sí, así sí No, prefiero uno solo Contestá SÍ o NO en los comentarios.",
+      "Probalo 7 días gratis. El link está en el perfil. 7 días gratis · link en el perfil Con tu planilla al lado, si querés."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-13_viral-planilla-en-paralelo"
+  },
+  {
+    "id": "2026-12-13_h4",
+    "fecha_hora": "2026-12-13T20:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-13_h4/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 4,
+    "texto": "Nuevo en el perfil. “No quiero largar la planilla de un día para el otro.”. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-13_viral-planilla-en-paralelo"
+  },
+  {
+    "id": "2026-12-14_viral-refinanciacion",
+    "fecha_hora": "2026-12-14T08:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-14_viral-refinanciacion/p01.jpg",
+      "media/2026-12-14_viral-refinanciacion/p02.jpg",
+      "media/2026-12-14_viral-refinanciacion/p03.jpg",
+      "media/2026-12-14_viral-refinanciacion/p04.jpg",
+      "media/2026-12-14_viral-refinanciacion/p05.jpg",
+      "media/2026-12-14_viral-refinanciacion/p06.jpg",
+      "media/2026-12-14_viral-refinanciacion/p07.jpg",
+      "media/2026-12-14_viral-refinanciacion/p08.jpg",
+      "media/2026-12-14_viral-refinanciacion/p09.jpg"
+    ],
+    "pie": "No puede pagar la cuota y refinanciás. A mitad de mes, el interés del mes entero todavía no corrió, y cobrarlo igual es la discusión de siempre.\n\nEn TrackeAR Pro los préstamos van con cuotas, en sistema francés, alemán o al vencimiento, con mora automática y refinanciación con solo el interés devengado. Y lo que te deben suma a tu patrimonio.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nMandáselo a tu socio.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una financiera No puede pagar la cuota. Refinanciás.",
+      "A mitad de mes, el interés del mes entero no corrió. Cobrarlo igual es la discusión de siempre.",
+      "¿Cuánto interés corresponde? La respuesta está en la placa 6",
+      "Al refinanciar en la planilla: Se suma el interés del mes entero La mora se calcula a mano El cliente discute el número",
+      "Y cada uno lo calcula distinto.",
+      "Préstamos con cuotas, de punta a punta. Francés, alemán o al vencimiento Mora automática Refinanciación con solo el interés devengado",
+      "Y lo que te deben suma a tu patrimonio.",
+      "¿Cómo calculás hoy una refinanciación? Con la planilla Con la calculadora Contestá en los comentarios.",
+      "Mandáselo a tu socio. 7 días gratis · link en el perfil Y que la mora se calcule sola."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-14_viral-refinanciacion"
+  },
+  {
+    "id": "2026-12-14_h1",
+    "fecha_hora": "2026-12-14T08:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-14_h1/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 1,
+    "texto": "Nuevo en el perfil. No puede pagar la cuota. Refinanciás.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-14_viral-refinanciacion"
+  },
+  {
+    "id": "2026-12-14_h5",
+    "fecha_hora": "2026-12-14T10:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-14_h5/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 5,
+    "texto": "¿Cómo calculás hoy una refinanciación? Con la planilla / Con la calculadora. Contestá en los comentarios.",
+    "depende_de": "2026-12-14_viral-refinanciacion"
+  },
+  {
+    "id": "2026-12-14_xpost-lo-que-tiene-que-tener",
+    "fecha_hora": "2026-12-14T11:00:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-14_xpost-lo-que-tiene-que-tener/p01.jpg",
+      "media/2026-12-14_xpost-lo-que-tiene-que-tener/p02.jpg",
+      "media/2026-12-14_xpost-lo-que-tiene-que-tener/p03.jpg",
+      "media/2026-12-14_xpost-lo-que-tiene-que-tener/p04.jpg",
+      "media/2026-12-14_xpost-lo-que-tiene-que-tener/p05.jpg",
+      "media/2026-12-14_xpost-lo-que-tiene-que-tener/p06.jpg",
+      "media/2026-12-14_xpost-lo-que-tiene-que-tener/p07.jpg",
+      "media/2026-12-14_xpost-lo-que-tiene-que-tener/p08.jpg"
+    ],
+    "pie": "Lo que tendría que tener un sistema para tu casa de cambio. ¿Qué le agregarías?\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Placa con formato de post de X de @trackearpro: Lo que tendría que tener un sistema para tu casa de cambio:",
+      "Placa con formato de post de X de @trackearpro: Que hable como tu mostrador.",
+      "Placa con formato de post de X de @trackearpro: Que funcione en el celular, sin instalar nada.",
+      "Placa con formato de post de X de @trackearpro: Que nadie pueda borrar un movimiento.",
+      "Placa con formato de post de X de @trackearpro: Que te deje llevarte tus datos.",
+      "Placa con formato de post de X de @trackearpro: Y lo principal:",
+      "Placa con formato de post de X de @trackearpro: Que te diga cuánto ganaste hoy, en dólares.",
+      "Placa con formato de post de X de @trackearpro: TrackeAR Pro tiene todo eso, y lo probás 7 días gratis antes de pagar. El link está en el perfil."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-14_xpost-lo-que-tiene-que-tener"
+  },
+  {
+    "id": "2026-12-14_h2",
+    "fecha_hora": "2026-12-14T11:10:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-14_h2/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 2,
+    "texto": "Nuevo en el perfil. Lo que tendría que tener un sistema para tu casa de cambio. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-14_xpost-lo-que-tiene-que-tener"
+  },
+  {
+    "id": "2026-12-14_viral-ganancia-a-las-16",
+    "fecha_hora": "2026-12-14T15:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-14_viral-ganancia-a-las-16/p01.jpg",
+      "media/2026-12-14_viral-ganancia-a-las-16/p02.jpg",
+      "media/2026-12-14_viral-ganancia-a-las-16/p03.jpg",
+      "media/2026-12-14_viral-ganancia-a-las-16/p04.jpg",
+      "media/2026-12-14_viral-ganancia-a-las-16/p05.jpg",
+      "media/2026-12-14_viral-ganancia-a-las-16/p06.jpg",
+      "media/2026-12-14_viral-ganancia-a-las-16/p07.jpg",
+      "media/2026-12-14_viral-ganancia-a-las-16/p08.jpg",
+      "media/2026-12-14_viral-ganancia-a-las-16/p09.jpg"
+    ],
+    "pie": "Son las 16. ¿Cuánto llevás ganado hoy? Con la planilla, la respuesta llega a la noche, o a fin de mes.\n\nEn TrackeAR Pro la ganancia del día está en la primera pantalla, todo el día: tus cajas en dólares, más lo que te deben, menos lo que debés, contra la foto de las 00:00.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nComentá GANANCIA y te mostramos la app.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Para dueños de financieras y casas de cambio Son las 16. ¿Cuánto llevás ganado hoy?",
+      "Con la planilla, la respuesta llega a la noche. O a fin de mes, si llega.",
+      "¿Se puede saber a cualquier hora? Lo ves en la placa 6",
+      "Para saberlo ahora, tendrías que: Sumar todas las cajas Pasar todo a dólares Sumar lo que te deben, restar lo que debés Comparar contra cómo arrancaste",
+      "Nadie hace eso a las 16.",
+      "En la primera pantalla, todo el día. Contra la foto de las 00:00, en dólares. + US$ 1.283,87 Ganancia de hoy",
+      "Sin esperar a fin de mes.",
+      "¿Sabés cuánto ganaste hoy, antes de cerrar? Sí, a cualquier hora No, recién a la noche Contestá SÍ o NO en los comentarios.",
+      "Comentá GANANCIA y te mostramos la app. 7 días gratis · link en el perfil Y mirá tu ganancia a cualquier hora."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-14_viral-ganancia-a-las-16"
+  },
+  {
+    "id": "2026-12-14_h3",
+    "fecha_hora": "2026-12-14T15:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-14_h3/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 3,
+    "texto": "Nuevo en el perfil. Son las 16. ¿Cuánto llevás ganado hoy?. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-14_viral-ganancia-a-las-16"
+  },
+  {
+    "id": "2026-12-14_h6",
+    "fecha_hora": "2026-12-14T18:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-14_h6/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 6,
+    "texto": "¿Sabés cuánto ganaste hoy, antes de cerrar? Sí, a cualquier hora / No, recién a la noche. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-14_viral-ganancia-a-las-16"
+  },
+  {
+    "id": "2026-12-14_viral-estado-de-cuenta",
+    "fecha_hora": "2026-12-14T20:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-14_viral-estado-de-cuenta/p01.jpg",
+      "media/2026-12-14_viral-estado-de-cuenta/p02.jpg",
+      "media/2026-12-14_viral-estado-de-cuenta/p03.jpg",
+      "media/2026-12-14_viral-estado-de-cuenta/p04.jpg",
+      "media/2026-12-14_viral-estado-de-cuenta/p05.jpg",
+      "media/2026-12-14_viral-estado-de-cuenta/p06.jpg",
+      "media/2026-12-14_viral-estado-de-cuenta/p07.jpg",
+      "media/2026-12-14_viral-estado-de-cuenta/p08.jpg",
+      "media/2026-12-14_viral-estado-de-cuenta/p09.jpg"
+    ],
+    "pie": "Te pide el estado de cuenta y tardás media hora: buscar sus filas, sumar, restar los pagos parciales y mandarle una captura.\n\nEn TrackeAR Pro cada cliente tiene su ficha con su estado de cuenta, lo que te debe y lo que le debés, con cobros y pagos parciales. Y los estados de cuenta se exportan en PDF cuando quieras.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nMandáselo a tu encargado.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una casa de cambio Te pide el estado de cuenta. Tardás media hora.",
+      "Buscar sus filas, sumar, restar los pagos parciales. Y mandarle una captura de la pantalla.",
+      "¿Cuánto tendría que tardar? Lo ves en la placa 6",
+      "Armarlo a mano: Filtrar sus operaciones Restar los pagos parciales Sumar en dos monedas Mandar una captura",
+      "Y si te equivocás, discute.",
+      "En la ficha del cliente, listo. A mano Media hora y una captura de pantalla. En TrackeAR Pro Su estado de cuenta, con cobros y pagos parciales. Lo exportás en PDF.",
+      "Lo que te debe y lo que le debés.",
+      "¿Cuánto tardás hoy en armar un estado de cuenta? Menos de 5 minutos Más de 5 minutos Contestá en los comentarios.",
+      "Mandáselo a tu encargado. 7 días gratis · link en el perfil Y que el estado de cuenta salga solo."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-14_viral-estado-de-cuenta"
+  },
+  {
+    "id": "2026-12-14_h4",
+    "fecha_hora": "2026-12-14T20:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-14_h4/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 4,
+    "texto": "Nuevo en el perfil. Te pide el estado de cuenta. Tardás media hora.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-14_viral-estado-de-cuenta"
+  },
+  {
+    "id": "2026-12-15_viral-vacaciones",
+    "fecha_hora": "2026-12-15T08:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-15_viral-vacaciones/p01.jpg",
+      "media/2026-12-15_viral-vacaciones/p02.jpg",
+      "media/2026-12-15_viral-vacaciones/p03.jpg",
+      "media/2026-12-15_viral-vacaciones/p04.jpg",
+      "media/2026-12-15_viral-vacaciones/p05.jpg",
+      "media/2026-12-15_viral-vacaciones/p06.jpg",
+      "media/2026-12-15_viral-vacaciones/p07.jpg",
+      "media/2026-12-15_viral-vacaciones/p08.jpg",
+      "media/2026-12-15_viral-vacaciones/p09.jpg"
+    ],
+    "pie": "Te vas de vacaciones y el local sigue abierto. Dos semanas sin estar en el mostrador, y el celular sonando para preguntar cuánto hay.\n\nEn TrackeAR Pro ves desde el celular el patrimonio, la ganancia del día y lo que requiere atención. El arqueo de cada caja queda firmado y, arriba del monto que elijas, anular o editar necesita tu aprobación.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nMandáselo a tu socio.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Para dueños de financieras y casas de cambio Te vas de vacaciones. El local sigue abierto.",
+      "Dos semanas sin estar en el mostrador. Y el celular sonando para preguntar cuánto hay.",
+      "¿Qué mirarías desde afuera? Lo ves en la placa 6",
+      "Lo que te preguntás desde afuera: ¿Cuánto ganamos hoy? ¿Cuadró el arqueo? ¿Alguien anuló algo grande?",
+      "Y la respuesta llega por teléfono.",
+      "Desde el celular, sin llamar a nadie. Patrimonio y ganancia del día El arqueo de cada caja, firmado Anular arriba de tu monto, con tu aprobación",
+      "Y lo raro aparece en Requiere atención.",
+      "¿Podés irte una semana sin llamar al local? Sí, tranquilo No, imposible Contestá SÍ o NO en los comentarios.",
+      "Mandáselo a tu socio. 7 días gratis · link en el perfil Y mirá el local desde donde estés."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-15_viral-vacaciones"
+  },
+  {
+    "id": "2026-12-15_h1",
+    "fecha_hora": "2026-12-15T08:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-15_h1/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 1,
+    "texto": "Nuevo en el perfil. Te vas de vacaciones. El local sigue abierto.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-15_viral-vacaciones"
+  },
+  {
+    "id": "2026-12-15_h5",
+    "fecha_hora": "2026-12-15T10:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-15_h5/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 5,
+    "texto": "¿Podés irte una semana sin llamar al local? Sí, tranquilo / No, imposible. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-15_viral-vacaciones"
+  },
+  {
+    "id": "2026-12-15_xpost-reunion-de-socios",
+    "fecha_hora": "2026-12-15T11:00:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-15_xpost-reunion-de-socios/p01.jpg",
+      "media/2026-12-15_xpost-reunion-de-socios/p02.jpg",
+      "media/2026-12-15_xpost-reunion-de-socios/p03.jpg",
+      "media/2026-12-15_xpost-reunion-de-socios/p04.jpg",
+      "media/2026-12-15_xpost-reunion-de-socios/p05.jpg",
+      "media/2026-12-15_xpost-reunion-de-socios/p06.jpg",
+      "media/2026-12-15_xpost-reunion-de-socios/p07.jpg",
+      "media/2026-12-15_xpost-reunion-de-socios/p08.jpg"
+    ],
+    "pie": "Preguntas para la reunión de socios de fin de año de tu financiera. ¿Cuál es la más difícil?\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Placa con formato de post de X de @trackearpro: Preguntas para la reunión de socios de fin de año de tu financiera:",
+      "Placa con formato de post de X de @trackearpro: ¿Cuánto ganamos, mes por mes?",
+      "Placa con formato de post de X de @trackearpro: ¿Cuánto puso y cuánto retiró cada socio?",
+      "Placa con formato de post de X de @trackearpro: ¿Cuánto nos deben y cuánto debemos?",
+      "Placa con formato de post de X de @trackearpro: ¿Qué parte de la caja es capital de trabajo?",
+      "Placa con formato de post de X de @trackearpro: Y la que nadie quiere hacer:",
+      "Placa con formato de post de X de @trackearpro: ¿El número de la planilla es el real?",
+      "Placa con formato de post de X de @trackearpro: En TrackeAR Pro, aportes, retiros y dividendos quedan por socio, y todos miran el mismo número. Probalo 7 días gratis: el link está en el perfil."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-15_xpost-reunion-de-socios"
+  },
+  {
+    "id": "2026-12-15_h2",
+    "fecha_hora": "2026-12-15T11:10:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-15_h2/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 2,
+    "texto": "Nuevo en el perfil. Preguntas para la reunión de socios de fin de año de tu financiera. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-15_xpost-reunion-de-socios"
+  },
+  {
+    "id": "2026-12-15_viral-cliente-que-baja",
+    "fecha_hora": "2026-12-15T15:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-15_viral-cliente-que-baja/p01.jpg",
+      "media/2026-12-15_viral-cliente-que-baja/p02.jpg",
+      "media/2026-12-15_viral-cliente-que-baja/p03.jpg",
+      "media/2026-12-15_viral-cliente-que-baja/p04.jpg",
+      "media/2026-12-15_viral-cliente-que-baja/p05.jpg",
+      "media/2026-12-15_viral-cliente-que-baja/p06.jpg",
+      "media/2026-12-15_viral-cliente-que-baja/p07.jpg",
+      "media/2026-12-15_viral-cliente-que-baja/p08.jpg",
+      "media/2026-12-15_viral-cliente-que-baja/p09.jpg"
+    ],
+    "pie": "Tu mejor cliente operó 60 % menos este mes y nadie lo notó. Un cliente grande no avisa cuando se va: opera un poco menos cada mes (datos de ejemplo).\n\nEn TrackeAR Pro, en Resultados, ves la actividad por tipo, por cliente y por referido, contra el período anterior.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nMandáselo a tu socio.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una casa de cambio Tu mejor cliente operó 60 % menos. Nadie lo notó.",
+      "Cuando un cliente grande se va, no avisa. Opera un poco menos cada mes.",
+      "¿Dónde se ve antes de perderlo? Lo ves en la placa 6",
+      "Lo que muestra la planilla: Filas y filas. Ninguna compara contra el mes anterior. El volumen de cada cliente Contra el período anterior Quién bajó y cuánto",
+      "Y te enterás cuando ya se fue.",
+      "Actividad por cliente, contra el período anterior. Esteban Ruiz, mes anterior US$ 64.300 Esteban Ruiz, este mes US$ 25.720 Diferencia − 60 %",
+      "A tiempo, se lo puede llamar.",
+      "¿Sabés qué cliente operó menos este mes? Sí, lo veo No, ni idea Contestá SÍ o NO en los comentarios.",
+      "Mandáselo a tu socio. 7 días gratis · link en el perfil Y mirá quién opera más y quién menos."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-15_viral-cliente-que-baja"
+  },
+  {
+    "id": "2026-12-15_h3",
+    "fecha_hora": "2026-12-15T15:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-15_h3/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 3,
+    "texto": "Nuevo en el perfil. Tu mejor cliente operó 60 % menos. Nadie lo notó.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-15_viral-cliente-que-baja"
+  },
+  {
+    "id": "2026-12-15_h6",
+    "fecha_hora": "2026-12-15T18:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-15_h6/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 6,
+    "texto": "¿Sabés qué cliente operó menos este mes? Sí, lo veo / No, ni idea. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-15_viral-cliente-que-baja"
+  },
+  {
+    "id": "2026-12-15_viral-no-tengo-tiempo",
+    "fecha_hora": "2026-12-15T20:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-15_viral-no-tengo-tiempo/p01.jpg",
+      "media/2026-12-15_viral-no-tengo-tiempo/p02.jpg",
+      "media/2026-12-15_viral-no-tengo-tiempo/p03.jpg",
+      "media/2026-12-15_viral-no-tengo-tiempo/p04.jpg",
+      "media/2026-12-15_viral-no-tengo-tiempo/p05.jpg",
+      "media/2026-12-15_viral-no-tengo-tiempo/p06.jpg",
+      "media/2026-12-15_viral-no-tengo-tiempo/p07.jpg",
+      "media/2026-12-15_viral-no-tengo-tiempo/p08.jpg",
+      "media/2026-12-15_viral-no-tengo-tiempo/p09.jpg"
+    ],
+    "pie": "“No tengo tiempo de configurar un sistema.” Entre el mostrador y los clientes, no hay una semana libre.\n\nEn TrackeAR Pro la app te pregunta qué operás, monedas, cajas, locales y equipo, y cargás los saldos con los que arrancás para que tu patrimonio dé bien desde el primer día. Y si querés ayuda, te ayudamos a dejarla lista para que tu equipo opere solo.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Para dueños de financieras y casas de cambio “No tengo tiempo de configurar un sistema.”",
+      "Entre el mostrador y los clientes, no hay una semana libre. Y no hace falta.",
+      "¿Qué te pide la app? Lo ves en la placa 6",
+      "Lo que imaginás: Un plan de cuentas Una semana cargando datos Un técnico en el local",
+      "No es así.",
+      "La app te pregunta cómo trabajás. Qué operás y en qué monedas Tus cajas y tus locales Tu equipo, cada uno con su rol Los saldos con los que arrancás",
+      "Y si querés ayuda, te ayudamos.",
+      "¿Cuántas cajas tenés hoy? Hasta 3 Más de 3 Contestá en los comentarios.",
+      "Probalo 7 días gratis. El link está en el perfil. 7 días gratis · link en el perfil Lo configurás vos, con la app."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-15_viral-no-tengo-tiempo"
+  },
+  {
+    "id": "2026-12-15_h4",
+    "fecha_hora": "2026-12-15T20:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-15_h4/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 4,
+    "texto": "Nuevo en el perfil. “No tengo tiempo de configurar un sistema.”. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-15_viral-no-tengo-tiempo"
+  },
+  {
+    "id": "2026-12-16_viral-cual-es-la-planilla-buena",
+    "fecha_hora": "2026-12-16T08:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-16_viral-cual-es-la-planilla-buena/p01.jpg",
+      "media/2026-12-16_viral-cual-es-la-planilla-buena/p02.jpg",
+      "media/2026-12-16_viral-cual-es-la-planilla-buena/p03.jpg",
+      "media/2026-12-16_viral-cual-es-la-planilla-buena/p04.jpg",
+      "media/2026-12-16_viral-cual-es-la-planilla-buena/p05.jpg",
+      "media/2026-12-16_viral-cual-es-la-planilla-buena/p06.jpg",
+      "media/2026-12-16_viral-cual-es-la-planilla-buena/p07.jpg",
+      "media/2026-12-16_viral-cual-es-la-planilla-buena/p08.jpg",
+      "media/2026-12-16_viral-cual-es-la-planilla-buena/p09.jpg"
+    ],
+    "pie": "Caja final (2).xlsx. ¿Cuál es la buena? Cada uno guardó su copia y ninguna tiene todo.\n\nEn TrackeAR Pro todos trabajan con los mismos datos, en el celular y en la computadora. Lo que cargan los cajeros aparece en segundos, y cada carga es una fila propia: nadie escribe encima de otro.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nMandáselo a tu socio.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una financiera o casa de cambio Caja final (2).xlsx. ¿Cuál es la buena?",
+      "Cada uno guardó su copia. Y ninguna tiene todo.",
+      "¿Cuál tiene la última venta? La respuesta está en la placa 6",
+      "En la carpeta compartida: Caja.xlsx Caja final.xlsx Caja final (2).xlsx Caja NUEVA.xlsx",
+      "Y cada una da otro total.",
+      "Una sola versión, en el celular y en la compu. En la planilla Una copia por persona, y nadie sabe cuál vale. En TrackeAR Pro Los mismos datos para todos. Lo que carga un cajero aparece en segundos.",
+      "Nadie escribe encima de otro.",
+      "¿En tu casa hay más de una planilla de caja? Sí, varias No, una sola Contestá SÍ o NO en los comentarios.",
+      "Mandáselo a tu socio. 7 días gratis · link en el perfil Y que haya un solo número para todos."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-16_viral-cual-es-la-planilla-buena"
+  },
+  {
+    "id": "2026-12-16_h1",
+    "fecha_hora": "2026-12-16T08:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-16_h1/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 1,
+    "texto": "Nuevo en el perfil. Caja final (2).xlsx. ¿Cuál es la buena?. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-16_viral-cual-es-la-planilla-buena"
+  },
+  {
+    "id": "2026-12-16_h5",
+    "fecha_hora": "2026-12-16T10:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-16_h5/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 5,
+    "texto": "¿En tu casa hay más de una planilla de caja? Sí, varias / No, una sola. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-16_viral-cual-es-la-planilla-buena"
+  },
+  {
+    "id": "2026-12-16_xpost-antes-de-prestar",
+    "fecha_hora": "2026-12-16T11:00:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-16_xpost-antes-de-prestar/p01.jpg",
+      "media/2026-12-16_xpost-antes-de-prestar/p02.jpg",
+      "media/2026-12-16_xpost-antes-de-prestar/p03.jpg",
+      "media/2026-12-16_xpost-antes-de-prestar/p04.jpg",
+      "media/2026-12-16_xpost-antes-de-prestar/p05.jpg",
+      "media/2026-12-16_xpost-antes-de-prestar/p06.jpg",
+      "media/2026-12-16_xpost-antes-de-prestar/p07.jpg",
+      "media/2026-12-16_xpost-antes-de-prestar/p08.jpg"
+    ],
+    "pie": "Antes de prestarle a un cliente de tu financiera. ¿Cuál mirás vos?\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Placa con formato de post de X de @trackearpro: Antes de prestarle a un cliente de tu financiera:",
+      "Placa con formato de post de X de @trackearpro: ¿Cuánto te debe hoy?",
+      "Placa con formato de post de X de @trackearpro: ¿Pagó a tiempo las cuotas anteriores?",
+      "Placa con formato de post de X de @trackearpro: ¿Francés, alemán o al vencimiento?",
+      "Placa con formato de post de X de @trackearpro: ¿Cuánto te queda disponible después de prestar?",
+      "Placa con formato de post de X de @trackearpro: Y la que casi nadie mira:",
+      "Placa con formato de post de X de @trackearpro: ¿Cuánto de tu caja es capital de trabajo?",
+      "Placa con formato de post de X de @trackearpro: En TrackeAR Pro ves en su ficha lo que te debe y su estado de cuenta, y los préstamos van con cuotas y mora automática. Probalo 7 días gratis: el link está en el perfil."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-16_xpost-antes-de-prestar"
+  },
+  {
+    "id": "2026-12-16_h2",
+    "fecha_hora": "2026-12-16T11:10:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-16_h2/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 2,
+    "texto": "Nuevo en el perfil. Antes de prestarle a un cliente de tu financiera. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-16_xpost-antes-de-prestar"
+  },
+  {
+    "id": "2026-12-16_viral-aguinaldos",
+    "fecha_hora": "2026-12-16T15:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-16_viral-aguinaldos/p01.jpg",
+      "media/2026-12-16_viral-aguinaldos/p02.jpg",
+      "media/2026-12-16_viral-aguinaldos/p03.jpg",
+      "media/2026-12-16_viral-aguinaldos/p04.jpg",
+      "media/2026-12-16_viral-aguinaldos/p05.jpg",
+      "media/2026-12-16_viral-aguinaldos/p06.jpg",
+      "media/2026-12-16_viral-aguinaldos/p07.jpg",
+      "media/2026-12-16_viral-aguinaldos/p08.jpg",
+      "media/2026-12-16_viral-aguinaldos/p09.jpg"
+    ],
+    "pie": "Pagaste los aguinaldos y el día dio negativo. Un gasto grande baja la ganancia del día, y está bien: es un gasto real. Lo que importa es cómo viene el mes (datos de ejemplo).\n\nEn TrackeAR Pro ves la ganancia del día contra la foto de las 00:00 y la del mes contra la foto del 1° a las 00:00, con los gastos en Resultados.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nGuardalo para el cierre.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Para dueños de financieras y casas de cambio Pagaste los aguinaldos. El día dio negativo.",
+      "Un gasto grande baja la ganancia del día. Y está bien. Lo que importa es cómo viene el mes.",
+      "¿Fue un mal mes? La cuenta está en la placa 6",
+      "El día de los aguinaldos: Lo que dejó la operatoria + US$ 1.380,55 Aguinaldos, $ 3.720.000 − US$ 2.400,00 Ganancia de hoy − US$ 1.019,45",
+      "Mirado solo, asusta.",
+      "El mes, contra la foto del 1° a las 00:00. El mes, sin los aguinaldos + US$ 17.306,20 Aguinaldos − US$ 2.400,00 Ganancia del mes + US$ 14.906,20",
+      "El gasto es real. El mes también.",
+      "¿Mirás la ganancia del mes o solo la del día? La del mes Solo la del día Contestá en los comentarios.",
+      "Guardalo para el cierre. 7 días gratis · link en el perfil Y mirá el día y el mes, con la misma cuenta."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-16_viral-aguinaldos"
+  },
+  {
+    "id": "2026-12-16_h3",
+    "fecha_hora": "2026-12-16T15:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-16_h3/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 3,
+    "texto": "Nuevo en el perfil. Pagaste los aguinaldos. El día dio negativo.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-16_viral-aguinaldos"
+  },
+  {
+    "id": "2026-12-16_h6",
+    "fecha_hora": "2026-12-16T18:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-16_h6/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 6,
+    "texto": "¿Mirás la ganancia del mes o solo la del día? La del mes / Solo la del día. Contestá en los comentarios.",
+    "depende_de": "2026-12-16_viral-aguinaldos"
+  },
+  {
+    "id": "2026-12-16_viral-calculadora-de-la-web",
+    "fecha_hora": "2026-12-16T20:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-16_viral-calculadora-de-la-web/p01.jpg",
+      "media/2026-12-16_viral-calculadora-de-la-web/p02.jpg",
+      "media/2026-12-16_viral-calculadora-de-la-web/p03.jpg",
+      "media/2026-12-16_viral-calculadora-de-la-web/p04.jpg",
+      "media/2026-12-16_viral-calculadora-de-la-web/p05.jpg",
+      "media/2026-12-16_viral-calculadora-de-la-web/p06.jpg",
+      "media/2026-12-16_viral-calculadora-de-la-web/p07.jpg",
+      "media/2026-12-16_viral-calculadora-de-la-web/p08.jpg",
+      "media/2026-12-16_viral-calculadora-de-la-web/p09.jpg"
+    ],
+    "pie": "¿Cuánto ganaste hoy? Hacé la cuenta con tus números: en la web de TrackeAR Pro hay una calculadora con la misma cuenta que hace la app, sin aportes ni retiros de socios.\n\nCargás pesos y su cotización, dólares, euros, lo que te deben, lo que debés y tu patrimonio a medianoche, y te da tu patrimonio neto y la ganancia de hoy. La calculadora está en el link del perfil.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una financiera o casa de cambio ¿Cuánto ganaste hoy? Hacé la cuenta con tus números.",
+      "En la web, una calculadora con la cuenta de la app. Sin crear una cuenta.",
+      "¿Qué le cargás? Lo ves en la placa 4",
+      "Lo que le cargás: Pesos, dólares y euros La cotización Lo que te deben y lo que debés Tu patrimonio a medianoche",
+      "Y te da dos números.",
+      "Patrimonio neto y ganancia de hoy. Con los valores de ejemplo de la web: Patrimonio neto US$ 142.783,87 Ganancia de hoy + US$ 1.283,87",
+      "Es la misma cuenta, sin aportes ni retiros.",
+      "¿Hiciste alguna vez esta cuenta con tus números? Sí, la hago No, nunca Contestá SÍ o NO en los comentarios.",
+      "Probalo 7 días gratis. El link está en el perfil. 7 días gratis · link en el perfil La calculadora está en el link del perfil."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-16_viral-calculadora-de-la-web"
+  },
+  {
+    "id": "2026-12-16_h4",
+    "fecha_hora": "2026-12-16T20:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-16_h4/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 4,
+    "texto": "Nuevo en el perfil. ¿Cuánto ganaste hoy? Hacé la cuenta con tus números.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-16_viral-calculadora-de-la-web"
+  },
+  {
+    "id": "2026-12-17_viral-socio-saco-sin-avisar",
+    "fecha_hora": "2026-12-17T08:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-17_viral-socio-saco-sin-avisar/p01.jpg",
+      "media/2026-12-17_viral-socio-saco-sin-avisar/p02.jpg",
+      "media/2026-12-17_viral-socio-saco-sin-avisar/p03.jpg",
+      "media/2026-12-17_viral-socio-saco-sin-avisar/p04.jpg",
+      "media/2026-12-17_viral-socio-saco-sin-avisar/p05.jpg",
+      "media/2026-12-17_viral-socio-saco-sin-avisar/p06.jpg",
+      "media/2026-12-17_viral-socio-saco-sin-avisar/p07.jpg",
+      "media/2026-12-17_viral-socio-saco-sin-avisar/p08.jpg",
+      "media/2026-12-17_viral-socio-saco-sin-avisar/p09.jpg"
+    ],
+    "pie": "Un socio sacó US$ 2.000 y no avisó. Al cierre la caja da un faltante, y la sospecha cae sobre el cajero (datos de ejemplo).\n\nEn TrackeAR Pro un retiro queda registrado a nombre del socio, con aportes, retiros y dividendos por socio, y no se resta de la ganancia. Cargado como retiro, el arqueo da.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nMandáselo a tu socio.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Para socios de financieras y casas de cambio Un socio sacó US$ 2.000 y no avisó.",
+      "Al cierre, la caja da un faltante. Y la sospecha cae sobre el cajero.",
+      "¿Faltante o retiro? La respuesta está en la placa 6",
+      "El arqueo de las 20: Según la planilla US$ 31.640,00 Contado US$ 29.640,00 Faltante − US$ 2.000,00",
+      "Y el cajero no sabe qué decir.",
+      "Un retiro, a nombre del socio. En la planilla Un faltante sin explicación. − US$ 2.000,00 En TrackeAR Pro Un retiro a su nombre. No se resta de la ganancia.",
+      "Y el arqueo vuelve a dar.",
+      "¿En tu casa los socios cargan sus retiros? Sí, siempre No, sacan y listo Contestá SÍ o NO en los comentarios.",
+      "Mandáselo a tu socio. 7 días gratis · link en el perfil Y que cada retiro quede a nombre de quien lo hizo."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-17_viral-socio-saco-sin-avisar"
+  },
+  {
+    "id": "2026-12-17_h1",
+    "fecha_hora": "2026-12-17T08:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-17_h1/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 1,
+    "texto": "Nuevo en el perfil. Un socio sacó US$ 2.000 y no avisó.. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-17_viral-socio-saco-sin-avisar"
+  },
+  {
+    "id": "2026-12-17_h5",
+    "fecha_hora": "2026-12-17T10:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-17_h5/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 5,
+    "texto": "¿En tu casa los socios cargan sus retiros? Sí, siempre / No, sacan y listo. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-17_viral-socio-saco-sin-avisar"
+  },
+  {
+    "id": "2026-12-17_xpost-desde-la-playa",
+    "fecha_hora": "2026-12-17T11:00:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-17_xpost-desde-la-playa/p01.jpg",
+      "media/2026-12-17_xpost-desde-la-playa/p02.jpg",
+      "media/2026-12-17_xpost-desde-la-playa/p03.jpg",
+      "media/2026-12-17_xpost-desde-la-playa/p04.jpg",
+      "media/2026-12-17_xpost-desde-la-playa/p05.jpg",
+      "media/2026-12-17_xpost-desde-la-playa/p06.jpg",
+      "media/2026-12-17_xpost-desde-la-playa/p07.jpg",
+      "media/2026-12-17_xpost-desde-la-playa/p08.jpg"
+    ],
+    "pie": "Lo que el dueño de una casa de cambio quiere saber desde la playa. ¿Cuál preguntás primero?\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Placa con formato de post de X de @trackearpro: Lo que el dueño de una casa de cambio quiere saber desde la playa:",
+      "Placa con formato de post de X de @trackearpro: ¿Cuánto ganamos hoy?",
+      "Placa con formato de post de X de @trackearpro: ¿Cuadró el arqueo?",
+      "Placa con formato de post de X de @trackearpro: ¿Alguien anuló algo grande?",
+      "Placa con formato de post de X de @trackearpro: ¿Pasó algo fuera de lo normal?",
+      "Placa con formato de post de X de @trackearpro: Y lo que más tranquiliza:",
+      "Placa con formato de post de X de @trackearpro: No tener que llamar a nadie para saberlo.",
+      "Placa con formato de post de X de @trackearpro: En TrackeAR Pro lo ves desde el celular: la ganancia del día, el arqueo de cada caja firmado y lo que requiere atención. Probalo 7 días gratis: el link está en el perfil."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-17_xpost-desde-la-playa"
+  },
+  {
+    "id": "2026-12-17_h2",
+    "fecha_hora": "2026-12-17T11:10:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-17_h2/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 2,
+    "texto": "Nuevo en el perfil. Lo que el dueño de una casa de cambio quiere saber desde la playa. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-17_xpost-desde-la-playa"
+  },
+  {
+    "id": "2026-12-17_viral-cajas-fin-de-ano",
+    "fecha_hora": "2026-12-17T15:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-17_viral-cajas-fin-de-ano/p01.jpg",
+      "media/2026-12-17_viral-cajas-fin-de-ano/p02.jpg",
+      "media/2026-12-17_viral-cajas-fin-de-ano/p03.jpg",
+      "media/2026-12-17_viral-cajas-fin-de-ano/p04.jpg",
+      "media/2026-12-17_viral-cajas-fin-de-ano/p05.jpg",
+      "media/2026-12-17_viral-cajas-fin-de-ano/p06.jpg",
+      "media/2026-12-17_viral-cajas-fin-de-ano/p07.jpg",
+      "media/2026-12-17_viral-cajas-fin-de-ano/p08.jpg",
+      "media/2026-12-17_viral-cajas-fin-de-ano/p09.jpg"
+    ],
+    "pie": "Se termina el año. ¿Cuadran todas las cajas? Cerrar el año con una diferencia arrastrada es empezar el próximo mal, y nadie sabe de cuándo viene (datos de ejemplo).\n\nEn TrackeAR Pro el arqueo de cada caja queda firmado por quien lo hace, con su diferencia, y los meses cerrados no cambian.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nGuardalo para el cierre.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Si tenés una financiera o casa de cambio Se termina el año. ¿Cuadran todas las cajas?",
+      "Cerrar el año con una diferencia arrastrada es empezar el próximo mal. Y nadie sabe de cuándo viene.",
+      "¿Desde cuándo viene esa diferencia? Lo ves en la placa 6",
+      "Una diferencia de fin de año: Caja dólares, según la planilla US$ 48.215,40 Contado US$ 47.915,40 Diferencia − US$ 300,00",
+      "Y nadie se acuerda de cuándo empezó.",
+      "Cada arqueo, firmado y con su diferencia. En la planilla La diferencia se arrastra de mes en mes. En TrackeAR Pro Cada arqueo queda firmado, con su hora y su diferencia. Los meses cerrados no cambian.",
+      "Y el próximo año arranca limpio.",
+      "¿Vas a contar todas las cajas antes de fin de año? Sí, todas No, solo algunas Contestá SÍ o NO en los comentarios.",
+      "Guardalo para el cierre. 7 días gratis · link en el perfil Y que cada arqueo quede firmado."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-17_viral-cajas-fin-de-ano"
+  },
+  {
+    "id": "2026-12-17_h3",
+    "fecha_hora": "2026-12-17T15:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-17_h3/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 3,
+    "texto": "Nuevo en el perfil. Se termina el año. ¿Cuadran todas las cajas?. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-17_viral-cajas-fin-de-ano"
+  },
+  {
+    "id": "2026-12-17_h6",
+    "fecha_hora": "2026-12-17T18:00:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-17_h6/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 6,
+    "texto": "¿Vas a contar todas las cajas antes de fin de año? Sí, todas / No, solo algunas. Contestá SÍ o NO en los comentarios.",
+    "depende_de": "2026-12-17_viral-cajas-fin-de-ano"
+  },
+  {
+    "id": "2026-12-17_viral-el-ano-mes-por-mes",
+    "fecha_hora": "2026-12-17T20:30:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-12-17_viral-el-ano-mes-por-mes/p01.jpg",
+      "media/2026-12-17_viral-el-ano-mes-por-mes/p02.jpg",
+      "media/2026-12-17_viral-el-ano-mes-por-mes/p03.jpg",
+      "media/2026-12-17_viral-el-ano-mes-por-mes/p04.jpg",
+      "media/2026-12-17_viral-el-ano-mes-por-mes/p05.jpg",
+      "media/2026-12-17_viral-el-ano-mes-por-mes/p06.jpg",
+      "media/2026-12-17_viral-el-ano-mes-por-mes/p07.jpg",
+      "media/2026-12-17_viral-el-ano-mes-por-mes/p08.jpg",
+      "media/2026-12-17_viral-el-ano-mes-por-mes/p09.jpg"
+    ],
+    "pie": "Se termina el año. ¿Cuánto ganaste, mes por mes? En la planilla cada mes se cerró distinto, y algunos números se tocaron después.\n\nEn TrackeAR Pro, en Resultados, ves comisiones, intereses, gastos, faltantes y sobrantes por mes, con cierres que no cambian después. Y todos los socios miran el mismo número.\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nMandáselo a tu socio.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Para socios de financieras y casas de cambio Se termina el año. ¿Cuánto ganaste, mes por mes?",
+      "En la planilla, cada mes se cerró distinto. Y algunos números se tocaron después.",
+      "¿Qué mes fue el mejor? Lo ves en la placa 6",
+      "Lo que tenés para la reunión: Una planilla por mes Cada una con otra cuenta Meses tocados después del cierre",
+      "Y así no se puede comparar.",
+      "Resultados por mes, con cierres que no cambian. Comisiones, intereses y gastos Faltantes y sobrantes Cada mes, contra la foto del 1°",
+      "Y todos los socios miran el mismo número.",
+      "¿Sabés cuál fue tu mejor mes del año? Sí, lo sé No, tendría que mirar Contestá SÍ o NO en los comentarios.",
+      "Mandáselo a tu socio. 7 días gratis · link en el perfil Y mirá cada mes, con la misma cuenta."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-12-17_viral-el-ano-mes-por-mes"
+  },
+  {
+    "id": "2026-12-17_h4",
+    "fecha_hora": "2026-12-17T20:40:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-12-17_h4/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 4,
+    "texto": "Nuevo en el perfil. Se termina el año. ¿Cuánto ganaste, mes por mes?. Miralo en el perfil de @trackearpro.",
+    "depende_de": "2026-12-17_viral-el-ano-mes-por-mes"
   }
 ]
