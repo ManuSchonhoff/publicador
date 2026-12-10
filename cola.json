@@ -6829,61 +6829,6 @@
     "contenedor": "17913797382665550"
   },
   {
-    "id": "2026-11-20_xpost-apenas-abris",
-    "fecha_hora": "2026-11-20T11:00:00-03:00",
-    "tipo": "carrusel",
-    "archivos": [
-      "media/2026-11-20_xpost-apenas-abris/p01.jpg",
-      "media/2026-11-20_xpost-apenas-abris/p02.jpg",
-      "media/2026-11-20_xpost-apenas-abris/p03.jpg",
-      "media/2026-11-20_xpost-apenas-abris/p04.jpg",
-      "media/2026-11-20_xpost-apenas-abris/p05.jpg",
-      "media/2026-11-20_xpost-apenas-abris/p06.jpg",
-      "media/2026-11-20_xpost-apenas-abris/p07.jpg",
-      "media/2026-11-20_xpost-apenas-abris/p08.jpg"
-    ],
-    "pie": "Lo que el dueño de una financiera tendría que ver apenas abre. ¿Cuánto de esto ves hoy?\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
-    "alt": [
-      "Placa con formato de post de X de @trackearpro: Lo que el dueño de una financiera tendría que ver apenas abre:",
-      "Placa con formato de post de X de @trackearpro: Lo que vence hoy, para entregar o para cobrar.",
-      "Placa con formato de post de X de @trackearpro: Las operaciones lejos de la referencia.",
-      "Placa con formato de post de X de @trackearpro: Los clientes que operaron más de lo normal.",
-      "Placa con formato de post de X de @trackearpro: Los clientes nuevos con montos grandes.",
-      "Placa con formato de post de X de @trackearpro: Y antes que todo eso:",
-      "Placa con formato de post de X de @trackearpro: Cuánto ganó desde las 00:00, en dólares.",
-      "Placa con formato de post de X de @trackearpro: En TrackeAR Pro, el patrimonio, la ganancia del día y lo que requiere atención están en la primera pantalla. Probalo 7 días gratis: el link está en el perfil."
-    ],
-    "estado": "error",
-    "resultado": {
-      "error": "no se publicó: pasaron 187 min de la hora prevista (el máximo es 180).",
-      "cuando": "2026-11-20T14:07:29-03:00"
-    },
-    "portada": null,
-    "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-11-20_xpost-apenas-abris"
-  },
-  {
-    "id": "2026-11-20_h3",
-    "fecha_hora": "2026-11-20T11:10:00-03:00",
-    "tipo": "historia",
-    "archivos": [
-      "media/2026-11-20_h3/historia.jpg"
-    ],
-    "pie": "",
-    "alt": "",
-    "estado": "error",
-    "resultado": {
-      "error": "no se publicó: el posteo que anuncia ('2026-11-20_xpost-apenas-abris') está en error",
-      "cuando": "2026-11-20T14:07:29-03:00"
-    },
-    "portada": null,
-    "intentos": 0,
-    "origen": "2026-10-07/historias-auto",
-    "orden": 3,
-    "texto": "",
-    "depende_de": "2026-11-20_xpost-apenas-abris"
-  },
-  {
     "id": "2026-11-20_reel-1506-en-vez-de-1560",
     "fecha_hora": "2026-11-20T13:00:00-03:00",
     "tipo": "reel",
@@ -7467,45 +7412,6 @@
     "contenedor": "17914198284665550"
   },
   {
-    "id": "2026-11-23_reel-me-olvide-400",
-    "fecha_hora": "2026-11-23T13:00:00-03:00",
-    "tipo": "reel",
-    "archivos": [
-      "media/2026-11-23_reel-me-olvide-400/reel.mp4"
-    ],
-    "pie": "Te vende US$ 3.000 a 1.550, le das $ 4.650.000 y te dice: «Me olvidé 400, ¿me llevo todo y vuelvo después?» (datos de ejemplo).\n\nEn la planilla queda en un comentario. En la app cargás lo que entró, US$ 2.600, y la compra queda Parcial. En Pendientes ves quién te debe, cuánto falta, de qué operación es, desde cuándo y quién la cargó. Si vence, aparece en Hoy, en «Requiere atención».\n\nSon US$ 400: $ 620.000 a 1.550 que no se pierden entre 300 filas.\n\n¿Te pasó con un cliente?\n\nLo hice para mi financiera. Ahora es para la tuya.\n\nSomos un sistema de gestión. No compramos ni vendemos divisas.\n\nComentá GANANCIA y te mostramos cómo se ve en la app.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
-    "alt": "Reel de TrackeAR Pro, con voz en off y datos de ejemplo: «Me olvidé 400»: la compra en partes, en Pendientes.",
-    "estado": "error",
-    "resultado": {
-      "error": "no se publicó: pasaron 232 min de la hora prevista (el máximo es 180).",
-      "cuando": "2026-11-23T16:52:47-03:00"
-    },
-    "portada": "media/2026-11-23_reel-me-olvide-400/portada.jpg",
-    "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-11-23_reel-me-olvide-400"
-  },
-  {
-    "id": "2026-11-23_h1",
-    "fecha_hora": "2026-11-23T13:10:00-03:00",
-    "tipo": "historia",
-    "archivos": [
-      "media/2026-11-23_h1/historia.jpg"
-    ],
-    "pie": "",
-    "alt": "",
-    "estado": "error",
-    "resultado": {
-      "error": "no se publicó: pasaron 222 min de la hora prevista (el máximo es 180).",
-      "cuando": "2026-11-23T16:52:47-03:00"
-    },
-    "portada": null,
-    "intentos": 0,
-    "origen": "2026-10-07/historias-auto",
-    "orden": 1,
-    "texto": "",
-    "depende_de": "2026-11-23_reel-me-olvide-400"
-  },
-  {
     "id": "2026-11-24_reel-cargo-20000",
     "fecha_hora": "2026-11-24T13:00:00-03:00",
     "tipo": "reel",
@@ -7596,45 +7502,6 @@
     "contenedor": "17914681020665550"
   },
   {
-    "id": "2026-11-26_reel-tres-dias-afuera",
-    "fecha_hora": "2026-11-26T13:00:00-03:00",
-    "tipo": "reel",
-    "archivos": [
-      "media/2026-11-26_reel-tres-dias-afuera/reel.mp4"
-    ],
-    "pie": "Tres días afuera, llamando y mandando mensajes a la oficina para saber cuántos pesos libres hay. «Ahora te digo, estoy contando.»\n\nEn Hoy ves desde el celular el patrimonio, la ganancia del día y el disponible de cada moneda, en la primera pantalla y sin llamar a nadie: +US$ 1.842,48 de ganancia hoy (datos de ejemplo).\n\n¿Sos el de las llamadas?\n\nLo hice para mi financiera. Ahora es para la tuya.\n\nSomos un sistema de gestión. No compramos ni vendemos divisas.\n\nComentá GANANCIA y te mostramos cómo se ve en la app.\n\n#casadecambio #controldecaja #pymesargentinas #trackearpro",
-    "alt": "Reel de TrackeAR Pro, con voz en off y datos de ejemplo: Tres días afuera: la caja y la ganancia, en tu celular.",
-    "estado": "error",
-    "resultado": {
-      "error": "no se publicó: pasaron 210 min de la hora prevista (el máximo es 180).",
-      "cuando": "2026-11-26T16:30:03-03:00"
-    },
-    "portada": "media/2026-11-26_reel-tres-dias-afuera/portada.jpg",
-    "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-11-26_reel-tres-dias-afuera"
-  },
-  {
-    "id": "2026-11-26_h1",
-    "fecha_hora": "2026-11-26T13:10:00-03:00",
-    "tipo": "historia",
-    "archivos": [
-      "media/2026-11-26_h1/historia.jpg"
-    ],
-    "pie": "",
-    "alt": "",
-    "estado": "error",
-    "resultado": {
-      "error": "no se publicó: pasaron 200 min de la hora prevista (el máximo es 180).",
-      "cuando": "2026-11-26T16:30:03-03:00"
-    },
-    "portada": null,
-    "intentos": 0,
-    "origen": "2026-10-07/historias-auto",
-    "orden": 1,
-    "texto": "",
-    "depende_de": "2026-11-26_reel-tres-dias-afuera"
-  },
-  {
     "id": "2026-11-27_reel-referidos",
     "fecha_hora": "2026-11-27T13:00:00-03:00",
     "tipo": "reel",
@@ -7723,5 +7590,120 @@
     "texto": "",
     "depende_de": "2026-11-28_reel-dos-locales",
     "contenedor": "17915127798665550"
+  },
+  {
+    "id": "2026-11-20_xpost-apenas-abris",
+    "fecha_hora": "2026-12-10T15:01:00-03:00",
+    "tipo": "carrusel",
+    "archivos": [
+      "media/2026-11-20_xpost-apenas-abris/p01.jpg",
+      "media/2026-11-20_xpost-apenas-abris/p02.jpg",
+      "media/2026-11-20_xpost-apenas-abris/p03.jpg",
+      "media/2026-11-20_xpost-apenas-abris/p04.jpg",
+      "media/2026-11-20_xpost-apenas-abris/p05.jpg",
+      "media/2026-11-20_xpost-apenas-abris/p06.jpg",
+      "media/2026-11-20_xpost-apenas-abris/p07.jpg",
+      "media/2026-11-20_xpost-apenas-abris/p08.jpg"
+    ],
+    "pie": "Lo que el dueño de una financiera tendría que ver apenas abre. ¿Cuánto de esto ves hoy?\n\nSomos un sistema de gestión: no compramos ni vendemos divisas.\n\nProbalo 7 días gratis. El link está en el perfil.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": [
+      "Placa con formato de post de X de @trackearpro: Lo que el dueño de una financiera tendría que ver apenas abre:",
+      "Placa con formato de post de X de @trackearpro: Lo que vence hoy, para entregar o para cobrar.",
+      "Placa con formato de post de X de @trackearpro: Las operaciones lejos de la referencia.",
+      "Placa con formato de post de X de @trackearpro: Los clientes que operaron más de lo normal.",
+      "Placa con formato de post de X de @trackearpro: Los clientes nuevos con montos grandes.",
+      "Placa con formato de post de X de @trackearpro: Y antes que todo eso:",
+      "Placa con formato de post de X de @trackearpro: Cuánto ganó desde las 00:00, en dólares.",
+      "Placa con formato de post de X de @trackearpro: En TrackeAR Pro, el patrimonio, la ganancia del día y lo que requiere atención están en la primera pantalla. Probalo 7 días gratis: el link está en el perfil."
+    ],
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-11-20_xpost-apenas-abris"
+  },
+  {
+    "id": "2026-11-20_h3",
+    "fecha_hora": "2026-12-10T15:11:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-11-20_h3/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 3,
+    "texto": "",
+    "depende_de": "2026-11-20_xpost-apenas-abris"
+  },
+  {
+    "id": "2026-11-23_reel-me-olvide-400",
+    "fecha_hora": "2026-12-11T13:00:00-03:00",
+    "tipo": "reel",
+    "archivos": [
+      "media/2026-11-23_reel-me-olvide-400/reel.mp4"
+    ],
+    "pie": "Te vende US$ 3.000 a 1.550, le das $ 4.650.000 y te dice: «Me olvidé 400, ¿me llevo todo y vuelvo después?» (datos de ejemplo).\n\nEn la planilla queda en un comentario. En la app cargás lo que entró, US$ 2.600, y la compra queda Parcial. En Pendientes ves quién te debe, cuánto falta, de qué operación es, desde cuándo y quién la cargó. Si vence, aparece en Hoy, en «Requiere atención».\n\nSon US$ 400: $ 620.000 a 1.550 que no se pierden entre 300 filas.\n\n¿Te pasó con un cliente?\n\nLo hice para mi financiera. Ahora es para la tuya.\n\nSomos un sistema de gestión. No compramos ni vendemos divisas.\n\nComentá GANANCIA y te mostramos cómo se ve en la app.\n\n#casasdecambio #financieras #controldecaja #trackearpro",
+    "alt": "Reel de TrackeAR Pro, con voz en off y datos de ejemplo: «Me olvidé 400»: la compra en partes, en Pendientes.",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": "media/2026-11-23_reel-me-olvide-400/portada.jpg",
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-11-23_reel-me-olvide-400"
+  },
+  {
+    "id": "2026-11-23_h1",
+    "fecha_hora": "2026-12-11T13:10:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-11-23_h1/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 1,
+    "texto": "",
+    "depende_de": "2026-11-23_reel-me-olvide-400"
+  },
+  {
+    "id": "2026-11-26_reel-tres-dias-afuera",
+    "fecha_hora": "2026-12-12T13:00:00-03:00",
+    "tipo": "reel",
+    "archivos": [
+      "media/2026-11-26_reel-tres-dias-afuera/reel.mp4"
+    ],
+    "pie": "Tres días afuera, llamando y mandando mensajes a la oficina para saber cuántos pesos libres hay. «Ahora te digo, estoy contando.»\n\nEn Hoy ves desde el celular el patrimonio, la ganancia del día y el disponible de cada moneda, en la primera pantalla y sin llamar a nadie: +US$ 1.842,48 de ganancia hoy (datos de ejemplo).\n\n¿Sos el de las llamadas?\n\nLo hice para mi financiera. Ahora es para la tuya.\n\nSomos un sistema de gestión. No compramos ni vendemos divisas.\n\nComentá GANANCIA y te mostramos cómo se ve en la app.\n\n#casadecambio #controldecaja #pymesargentinas #trackearpro",
+    "alt": "Reel de TrackeAR Pro, con voz en off y datos de ejemplo: Tres días afuera: la caja y la ganancia, en tu celular.",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": "media/2026-11-26_reel-tres-dias-afuera/portada.jpg",
+    "intentos": 0,
+    "origen": "2026-10-07/feed-extra/2026-11-26_reel-tres-dias-afuera"
+  },
+  {
+    "id": "2026-11-26_h1",
+    "fecha_hora": "2026-12-12T13:10:00-03:00",
+    "tipo": "historia",
+    "archivos": [
+      "media/2026-11-26_h1/historia.jpg"
+    ],
+    "pie": "",
+    "alt": "",
+    "estado": "aprobado",
+    "resultado": null,
+    "portada": null,
+    "intentos": 0,
+    "origen": "2026-10-07/historias-auto",
+    "orden": 1,
+    "texto": "",
+    "depende_de": "2026-11-26_reel-tres-dias-afuera"
   }
 ]
