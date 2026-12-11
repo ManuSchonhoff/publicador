@@ -7679,11 +7679,17 @@
       "¿Mirás la ganancia en la caja de dólares? Sí, en esa No, en todas juntas Contestá SÍ o NO en los comentarios.",
       "Guardalo para el cierre. 7 días gratis · link en el perfil Y mirá todas tus cajas juntas, en dólares."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18170679997494021",
+      "permalink": "https://www.instagram.com/p/DgzoGx6HBL0/",
+      "publicado_en": "2026-12-11T08:31:14-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-11_viral-vendiste-y-ganaste"
+    "origen": "2026-10-07/feed-extra/2026-12-11_viral-vendiste-y-ganaste",
+    "contenedor": "17917271787665550"
   },
   {
     "id": "2026-12-11_h1",
@@ -7694,14 +7700,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18127466767935748",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4049761569651586592",
+      "publicado_en": "2026-12-11T08:40:32-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 1,
     "texto": "Nuevo en el perfil. Tenés US$ 5.000 menos en la caja. Y ganaste.. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-11_viral-vendiste-y-ganaste"
+    "depende_de": "2026-12-11_viral-vendiste-y-ganaste",
+    "contenedor": "17917274301665550"
   },
   {
     "id": "2026-12-11_h5",
@@ -7712,14 +7724,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18115263848240129",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4049801833803998196",
+      "publicado_en": "2026-12-11T10:00:34-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 5,
     "texto": "¿Mirás la ganancia en la caja de dólares? Sí, en esa / No, en todas juntas. Contestá SÍ o NO en los comentarios.",
-    "depende_de": "2026-12-11_viral-vendiste-y-ganaste"
+    "depende_de": "2026-12-11_viral-vendiste-y-ganaste",
+    "contenedor": "17917289481665550"
   },
   {
     "id": "2026-12-11_xpost-operaciones-del-mostrador",
@@ -7746,11 +7764,17 @@
       "Placa con formato de post de X de @trackearpro: La ganancia del día, en dólares, contra la foto de las 00:00.",
       "Placa con formato de post de X de @trackearpro: TrackeAR Pro habla como tu mostrador: no adaptás tu operatoria a un plan de cuentas. Probalo 7 días gratis: el link está en el perfil."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18017435564763009",
+      "permalink": "https://www.instagram.com/p/Dgz5QHDHEB3/",
+      "publicado_en": "2026-12-11T11:01:03-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-11_xpost-operaciones-del-mostrador"
+    "origen": "2026-10-07/feed-extra/2026-12-11_xpost-operaciones-del-mostrador",
+    "contenedor": "17917299234665550"
   },
   {
     "id": "2026-12-11_h2",
@@ -7761,14 +7785,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "17975501274193184",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4049837067534662018",
+      "publicado_en": "2026-12-11T11:10:30-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 2,
     "texto": "Nuevo en el perfil. Operaciones de una casa de cambio que un sistema contable no entiende. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-11_xpost-operaciones-del-mostrador"
+    "depende_de": "2026-12-11_xpost-operaciones-del-mostrador",
+    "contenedor": "17917300785665550"
   },
   {
     "id": "2026-11-23_reel-me-olvide-400",
