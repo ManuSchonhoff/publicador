@@ -296,3 +296,15 @@
 2026-12-12 00:25 · 2026-12-11_h6 · historia · ERROR · no se publicó: no salió el 11/12 y hoy ya es 12/12. No se publica en otro día (las fechas impresas tienen que coincidir).
 2026-12-12 00:25 · 2026-12-11_viral-lo-hizo-un-dueno · carrusel · ERROR · no se publicó: no salió el 11/12 y hoy ya es 12/12. No se publica en otro día (las fechas impresas tienen que coincidir).
 2026-12-12 00:25 · 2026-12-11_h4 · historia · ERROR · no se publicó: no salió el 11/12 y hoy ya es 12/12. No se publica en otro día (las fechas impresas tienen que coincidir).
+2026-12-12 15:44 · 2026-12-12_viral-compra-cargada-como-venta · carrusel · ERROR · no se publicó: pasaron 434 min de la hora prevista (el máximo es 180).
+2026-12-12 15:44 · 2026-12-12_h1 · historia · ERROR · no se publicó: pasaron 424 min de la hora prevista (el máximo es 180).
+2026-12-12 15:44 · 2026-12-12_h5 · historia · ERROR · no se publicó: pasaron 344 min de la hora prevista (el máximo es 180).
+2026-12-12 15:44 · 2026-12-12_xpost-cosas-a-mano · carrusel · ERROR · no se publicó: pasaron 284 min de la hora prevista (el máximo es 180).
+2026-12-12 15:44 · 2026-12-12_h2 · historia · ERROR · no se publicó: pasaron 274 min de la hora prevista (el máximo es 180).
+2026-12-12 15:45 · 2026-11-26_reel-tres-dias-afuera · reel · PUBLICADA · https://www.instagram.com/reel/Dg2-k2vC-xE/ · publicada por el publicador
+2026-12-12 15:46 · 2026-11-26_h1 · historia · PUBLICADA · https://www.instagram.com/stories/trackearpro/4050700529730762802 · publicada por el publicador
+2026-12-12 15:46 · 2026-12-12_viral-cuatro-clientes-tres-monedas · carrusel · PUBLICADA · https://www.instagram.com/p/Dg2-v73Fj9B/ · publicada por el publicador
+2026-12-12 15:46 · 2026-12-12_h3 · historia · PUBLICADA · https://www.instagram.com/stories/trackearpro/4050700995818572031 · publicada por el publicador
+2026-12-12 18:00 · 2026-12-12_h6 · historia · PUBLICADA · https://www.instagram.com/stories/trackearpro/4050768206084059724 · publicada por el publicador
+2026-12-12 20:31 · 2026-12-12_viral-prestamo-frances-aleman · carrusel · PUBLICADA · https://www.instagram.com/p/Dg3fSG3lnf4/ · publicada por el publicador
+2026-12-12 20:40 · 2026-12-12_h4 · historia · PUBLICADA · https://www.instagram.com/stories/trackearpro/4050848734053331675 · publicada por el publicador

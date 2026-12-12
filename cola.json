@@ -8001,8 +8001,11 @@
       "¿Tu cajero ve cómo quedan las cajas antes de confirmar? Sí, antes No, después Contestá SÍ o NO en los comentarios.",
       "Mandáselo a tu encargado. 7 días gratis · link en el perfil Y mirá cómo quedan las cajas antes de confirmar."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 434 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-12T15:44:56-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/feed-extra/2026-12-12_viral-compra-cargada-como-venta"
@@ -8016,8 +8019,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 424 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-12T15:44:56-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -8034,8 +8040,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 344 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-12T15:44:56-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -8068,8 +8077,11 @@
       "Placa con formato de post de X de @trackearpro: Saber cuánto ganó hoy.",
       "Placa con formato de post de X de @trackearpro: En TrackeAR Pro todo eso lo hace la app, a medida que se carga. Probalo 7 días gratis: el link está en el perfil."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 284 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-12T15:44:56-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/feed-extra/2026-12-12_xpost-cosas-a-mano"
@@ -8083,8 +8095,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 274 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-12T15:44:56-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -8101,11 +8116,17 @@
     ],
     "pie": "Tres días afuera, llamando y mandando mensajes a la oficina para saber cuántos pesos libres hay. «Ahora te digo, estoy contando.»\n\nEn Hoy ves desde el celular el patrimonio, la ganancia del día y el disponible de cada moneda, en la primera pantalla y sin llamar a nadie: +US$ 1.842,48 de ganancia hoy (datos de ejemplo).\n\n¿Sos el de las llamadas?\n\nLo hice para mi financiera. Ahora es para la tuya.\n\nSomos un sistema de gestión. No compramos ni vendemos divisas.\n\nComentá GANANCIA y te mostramos cómo se ve en la app.\n\n#casadecambio #controldecaja #pymesargentinas #trackearpro",
     "alt": "Reel de TrackeAR Pro, con voz en off y datos de ejemplo: Tres días afuera: la caja y la ganancia, en tu celular.",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18151437925571199",
+      "permalink": "https://www.instagram.com/reel/Dg2-k2vC-xE/",
+      "publicado_en": "2026-12-12T15:45:53-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": "media/2026-11-26_reel-tres-dias-afuera/portada.jpg",
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-11-26_reel-tres-dias-afuera"
+    "origen": "2026-10-07/feed-extra/2026-11-26_reel-tres-dias-afuera",
+    "contenedor": "17917616178665550"
   },
   {
     "id": "2026-11-26_h1",
@@ -8116,14 +8137,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18109657127339734",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4050700529730762802",
+      "publicado_en": "2026-12-12T15:46:04-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 1,
     "texto": "",
-    "depende_de": "2026-11-26_reel-tres-dias-afuera"
+    "depende_de": "2026-11-26_reel-tres-dias-afuera",
+    "contenedor": "17917616418665550"
   },
   {
     "id": "2026-12-12_viral-cuatro-clientes-tres-monedas",
@@ -8152,11 +8179,17 @@
       "¿Sabés cuánto te deben en total, en dólares? Sí, al centavo No, tendría que sumar Contestá SÍ o NO en los comentarios.",
       "Guardalo para el cierre. 7 días gratis · link en el perfil Y mirá cuánto te deben, en dólares."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18020322770987471",
+      "permalink": "https://www.instagram.com/p/Dg2-v73Fj9B/",
+      "publicado_en": "2026-12-12T15:46:48-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-12_viral-cuatro-clientes-tres-monedas"
+    "origen": "2026-10-07/feed-extra/2026-12-12_viral-cuatro-clientes-tres-monedas",
+    "contenedor": "17917616649665550"
   },
   {
     "id": "2026-12-12_h3",
@@ -8167,14 +8200,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18153793033485178",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4050700995818572031",
+      "publicado_en": "2026-12-12T15:46:59-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 3,
     "texto": "Nuevo en el perfil. Te deben cuatro clientes, en tres monedas.. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-12_viral-cuatro-clientes-tres-monedas"
+    "depende_de": "2026-12-12_viral-cuatro-clientes-tres-monedas",
+    "contenedor": "17917616715665550"
   },
   {
     "id": "2026-12-12_h6",
@@ -8185,14 +8224,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18032618519874726",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4050768206084059724",
+      "publicado_en": "2026-12-12T18:00:32-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 6,
     "texto": "¿Sabés cuánto te deben en total, en dólares? Sí, al centavo / No, tendría que sumar. Contestá SÍ o NO en los comentarios.",
-    "depende_de": "2026-12-12_viral-cuatro-clientes-tres-monedas"
+    "depende_de": "2026-12-12_viral-cuatro-clientes-tres-monedas",
+    "contenedor": "17917633017665550"
   },
   {
     "id": "2026-12-12_viral-prestamo-frances-aleman",
@@ -8221,11 +8266,17 @@
       "¿Cómo prestás en tu financiera? Cuota fija Cuota que baja Contestá en los comentarios.",
       "Mandáselo a tu socio. 7 días gratis · link en el perfil Y que las cuotas y la mora se calculen solas."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "17905437309388773",
+      "permalink": "https://www.instagram.com/p/Dg3fSG3lnf4/",
+      "publicado_en": "2026-12-12T20:31:06-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-12_viral-prestamo-frances-aleman"
+    "origen": "2026-10-07/feed-extra/2026-12-12_viral-prestamo-frances-aleman",
+    "contenedor": "17917650261665550"
   },
   {
     "id": "2026-12-12_h4",
@@ -8236,14 +8287,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "17921504925522035",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4050848734053331675",
+      "publicado_en": "2026-12-12T20:40:31-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 4,
     "texto": "Nuevo en el perfil. US$ 8.400 en 3 cuotas. ¿Fija o que baje?. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-12_viral-prestamo-frances-aleman"
+    "depende_de": "2026-12-12_viral-prestamo-frances-aleman",
+    "contenedor": "17917651701665550"
   },
   {
     "id": "2026-12-13_viral-deuda-en-pesos",
