@@ -8329,11 +8329,17 @@
       "¿Mirás tus deudas en pesos en dólares? Sí, todos los días No, solo en pesos Contestá SÍ o NO en los comentarios.",
       "Guardalo para el cierre. 7 días gratis · link en el perfil Y mirá lo que debés, en dólares."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18122188034086553",
+      "permalink": "https://www.instagram.com/p/Dg4xsUvIK9E/",
+      "publicado_en": "2026-12-13T08:31:13-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-13_viral-deuda-en-pesos"
+    "origen": "2026-10-07/feed-extra/2026-12-13_viral-deuda-en-pesos",
+    "contenedor": "17917772406665550"
   },
   {
     "id": "2026-12-13_h1",
@@ -8344,14 +8350,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18242691127320842",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4051211123931835698",
+      "publicado_en": "2026-12-13T08:40:32-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 1,
     "texto": "Nuevo en el perfil. Le debés pesos a un cliente. Y el dólar subió.. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-13_viral-deuda-en-pesos"
+    "depende_de": "2026-12-13_viral-deuda-en-pesos",
+    "contenedor": "17917773450665550"
   },
   {
     "id": "2026-12-13_h5",
@@ -8362,14 +8374,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "17994881223092859",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4051251386507133555",
+      "publicado_en": "2026-12-13T10:00:34-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 5,
     "texto": "¿Mirás tus deudas en pesos en dólares? Sí, todos los días / No, solo en pesos. Contestá SÍ o NO en los comentarios.",
-    "depende_de": "2026-12-13_viral-deuda-en-pesos"
+    "depende_de": "2026-12-13_viral-deuda-en-pesos",
+    "contenedor": "17917793955665550"
   },
   {
     "id": "2026-12-13_xpost-mesa-de-dinero",
