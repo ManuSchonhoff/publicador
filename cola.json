@@ -8414,8 +8414,11 @@
       "Placa con formato de post de X de @trackearpro: ¿Cuánto ganamos hoy, en dólares?",
       "Placa con formato de post de X de @trackearpro: TrackeAR Pro está hecho para financieras, casas de cambio y mesas de dinero de la Argentina. Probalo 7 días gratis: el link está en el perfil."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 550 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-13T20:10:26-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/feed-extra/2026-12-13_xpost-mesa-de-dinero"
@@ -8429,8 +8432,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 540 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-13T20:10:26-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -8465,8 +8471,11 @@
       "¿Sabés quién firmó cada arqueo de este mes? Sí, uno por uno No, no queda anotado Contestá SÍ o NO en los comentarios.",
       "Mandáselo a tu encargado. 7 días gratis · link en el perfil Y mirá quién firmó cada arqueo."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 280 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-13T20:10:26-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/feed-extra/2026-12-13_viral-faltante-mismo-turno"
@@ -8480,8 +8489,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 270 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-13T20:10:26-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -8498,8 +8510,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: el posteo que anuncia ('2026-12-13_viral-faltante-mismo-turno') está en error",
+      "cuando": "2026-12-13T20:10:26-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -8534,11 +8549,17 @@
       "¿Probarías un sistema con la planilla en paralelo? Sí, así sí No, prefiero uno solo Contestá SÍ o NO en los comentarios.",
       "Probalo 7 días gratis. El link está en el perfil. 7 días gratis · link en el perfil Con tu planilla al lado, si querés."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18249532702315505",
+      "permalink": "https://www.instagram.com/p/Dg6EEmJG6lD/",
+      "publicado_en": "2026-12-13T20:31:02-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-13_viral-planilla-en-paralelo"
+    "origen": "2026-10-07/feed-extra/2026-12-13_viral-planilla-en-paralelo",
+    "contenedor": "17917916085665550"
   },
   {
     "id": "2026-12-13_h4",
@@ -8549,14 +8570,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18122376062582285",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4051573506320306931",
+      "publicado_en": "2026-12-13T20:40:30-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 4,
     "texto": "Nuevo en el perfil. “No quiero largar la planilla de un día para el otro.”. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-13_viral-planilla-en-paralelo"
+    "depende_de": "2026-12-13_viral-planilla-en-paralelo",
+    "contenedor": "17917917429665550"
   },
   {
     "id": "2026-12-14_viral-refinanciacion",

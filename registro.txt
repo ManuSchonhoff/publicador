@@ -311,3 +311,10 @@
 2026-12-13 08:31 · 2026-12-13_viral-deuda-en-pesos · carrusel · PUBLICADA · https://www.instagram.com/p/Dg4xsUvIK9E/ · publicada por el publicador
 2026-12-13 08:40 · 2026-12-13_h1 · historia · PUBLICADA · https://www.instagram.com/stories/trackearpro/4051211123931835698 · publicada por el publicador
 2026-12-13 10:00 · 2026-12-13_h5 · historia · PUBLICADA · https://www.instagram.com/stories/trackearpro/4051251386507133555 · publicada por el publicador
+2026-12-13 20:10 · 2026-12-13_xpost-mesa-de-dinero · carrusel · ERROR · no se publicó: pasaron 550 min de la hora prevista (el máximo es 180).
+2026-12-13 20:10 · 2026-12-13_h2 · historia · ERROR · no se publicó: pasaron 540 min de la hora prevista (el máximo es 180).
+2026-12-13 20:10 · 2026-12-13_viral-faltante-mismo-turno · carrusel · ERROR · no se publicó: pasaron 280 min de la hora prevista (el máximo es 180).
+2026-12-13 20:10 · 2026-12-13_h3 · historia · ERROR · no se publicó: pasaron 270 min de la hora prevista (el máximo es 180).
+2026-12-13 20:10 · 2026-12-13_h6 · historia · ERROR · no se publicó: el posteo que anuncia ('2026-12-13_viral-faltante-mismo-turno') está en error
+2026-12-13 20:31 · 2026-12-13_viral-planilla-en-paralelo · carrusel · PUBLICADA · https://www.instagram.com/p/Dg6EEmJG6lD/ · publicada por el publicador
+2026-12-13 20:40 · 2026-12-13_h4 · historia · PUBLICADA · https://www.instagram.com/stories/trackearpro/4051573506320306931 · publicada por el publicador
