@@ -8612,11 +8612,17 @@
       "¿Cómo calculás hoy una refinanciación? Con la planilla Con la calculadora Contestá en los comentarios.",
       "Mandáselo a tu socio. 7 días gratis · link en el perfil Y que la mora se calcule sola."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "17976556206190978",
+      "permalink": "https://www.instagram.com/p/Dg7WfEEEaIF/",
+      "publicado_en": "2026-12-14T08:31:12-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-14_viral-refinanciacion"
+    "origen": "2026-10-07/feed-extra/2026-12-14_viral-refinanciacion",
+    "contenedor": "17918088114665550"
   },
   {
     "id": "2026-12-14_h1",
@@ -8627,14 +8633,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18126410896933989",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4051935894940247698",
+      "publicado_en": "2026-12-14T08:40:32-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 1,
     "texto": "Nuevo en el perfil. No puede pagar la cuota. Refinanciás.. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-14_viral-refinanciacion"
+    "depende_de": "2026-12-14_viral-refinanciacion",
+    "contenedor": "17918089380665550"
   },
   {
     "id": "2026-12-14_h5",
@@ -8645,14 +8657,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18143434792711940",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4051976160493560947",
+      "publicado_en": "2026-12-14T10:00:31-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 5,
     "texto": "¿Cómo calculás hoy una refinanciación? Con la planilla / Con la calculadora. Contestá en los comentarios.",
-    "depende_de": "2026-12-14_viral-refinanciacion"
+    "depende_de": "2026-12-14_viral-refinanciacion",
+    "contenedor": "17918108004665550"
   },
   {
     "id": "2026-12-14_xpost-lo-que-tiene-que-tener",
@@ -8679,11 +8697,17 @@
       "Placa con formato de post de X de @trackearpro: Que te diga cuánto ganaste hoy, en dólares.",
       "Placa con formato de post de X de @trackearpro: TrackeAR Pro tiene todo eso, y lo probás 7 días gratis antes de pagar. El link está en el perfil."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18118804322024819",
+      "permalink": "https://www.instagram.com/p/Dg7noaSEQNa/",
+      "publicado_en": "2026-12-14T11:01:00-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-14_xpost-lo-que-tiene-que-tener"
+    "origen": "2026-10-07/feed-extra/2026-12-14_xpost-lo-que-tiene-que-tener",
+    "contenedor": "17918130723665550"
   },
   {
     "id": "2026-12-14_h2",
@@ -8694,14 +8718,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18083473514775569",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4052011392017974756",
+      "publicado_en": "2026-12-14T11:10:31-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 2,
     "texto": "Nuevo en el perfil. Lo que tendría que tener un sistema para tu casa de cambio. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-14_xpost-lo-que-tiene-que-tener"
+    "depende_de": "2026-12-14_xpost-lo-que-tiene-que-tener",
+    "contenedor": "17918131962665550"
   },
   {
     "id": "2026-12-14_viral-ganancia-a-las-16",
