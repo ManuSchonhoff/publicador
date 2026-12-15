@@ -8760,8 +8760,11 @@
       "¿Sabés cuánto ganaste hoy, antes de cerrar? Sí, a cualquier hora No, recién a la noche Contestá SÍ o NO en los comentarios.",
       "Comentá GANANCIA y te mostramos la app. 7 días gratis · link en el perfil Y mirá tu ganancia a cualquier hora."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 14/12 y hoy ya es 15/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-15T08:30:23-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/feed-extra/2026-12-14_viral-ganancia-a-las-16"
@@ -8775,8 +8778,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 14/12 y hoy ya es 15/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-15T08:30:23-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -8793,8 +8799,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 14/12 y hoy ya es 15/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-15T08:30:23-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -8829,8 +8838,11 @@
       "¿Cuánto tardás hoy en armar un estado de cuenta? Menos de 5 minutos Más de 5 minutos Contestá en los comentarios.",
       "Mandáselo a tu encargado. 7 días gratis · link en el perfil Y que el estado de cuenta salga solo."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 14/12 y hoy ya es 15/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-15T08:30:23-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/feed-extra/2026-12-14_viral-estado-de-cuenta"
@@ -8844,8 +8856,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 14/12 y hoy ya es 15/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-15T08:30:23-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -8880,11 +8895,17 @@
       "¿Podés irte una semana sin llamar al local? Sí, tranquilo No, imposible Contestá SÍ o NO en los comentarios.",
       "Mandáselo a tu socio. 7 días gratis · link en el perfil Y mirá el local desde donde estés."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18133461695514578",
+      "permalink": "https://www.instagram.com/p/Dg97RrAFhwm/",
+      "publicado_en": "2026-12-15T08:31:09-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-15_viral-vacaciones"
+    "origen": "2026-10-07/feed-extra/2026-12-15_viral-vacaciones",
+    "contenedor": "17918423250665550"
   },
   {
     "id": "2026-12-15_h1",
@@ -8895,14 +8916,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18104076548552517",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4052660671468676648",
+      "publicado_en": "2026-12-15T08:40:31-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 1,
     "texto": "Nuevo en el perfil. Te vas de vacaciones. El local sigue abierto.. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-15_viral-vacaciones"
+    "depende_de": "2026-12-15_viral-vacaciones",
+    "contenedor": "17918424594665550"
   },
   {
     "id": "2026-12-15_h5",
@@ -8913,14 +8940,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18121677151803813",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4052700936996814451",
+      "publicado_en": "2026-12-15T10:00:31-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 5,
     "texto": "¿Podés irte una semana sin llamar al local? Sí, tranquilo / No, imposible. Contestá SÍ o NO en los comentarios.",
-    "depende_de": "2026-12-15_viral-vacaciones"
+    "depende_de": "2026-12-15_viral-vacaciones",
+    "contenedor": "17918454717665550"
   },
   {
     "id": "2026-12-15_xpost-reunion-de-socios",
