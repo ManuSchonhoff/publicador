@@ -8980,8 +8980,11 @@
       "Placa con formato de post de X de @trackearpro: ¿El número de la planilla es el real?",
       "Placa con formato de post de X de @trackearpro: En TrackeAR Pro, aportes, retiros y dividendos quedan por socio, y todos miran el mismo número. Probalo 7 días gratis: el link está en el perfil."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 15/12 y hoy ya es 16/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-16T00:29:35-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/feed-extra/2026-12-15_xpost-reunion-de-socios"
@@ -8995,8 +8998,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 15/12 y hoy ya es 16/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-16T00:29:35-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -9031,8 +9037,11 @@
       "¿Sabés qué cliente operó menos este mes? Sí, lo veo No, ni idea Contestá SÍ o NO en los comentarios.",
       "Mandáselo a tu socio. 7 días gratis · link en el perfil Y mirá quién opera más y quién menos."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 15/12 y hoy ya es 16/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-16T00:29:35-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/feed-extra/2026-12-15_viral-cliente-que-baja"
@@ -9046,8 +9055,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 15/12 y hoy ya es 16/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-16T00:29:35-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -9064,8 +9076,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 15/12 y hoy ya es 16/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-16T00:29:35-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -9100,8 +9115,11 @@
       "¿Cuántas cajas tenés hoy? Hasta 3 Más de 3 Contestá en los comentarios.",
       "Probalo 7 días gratis. El link está en el perfil. 7 días gratis · link en el perfil Lo configurás vos, con la app."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 15/12 y hoy ya es 16/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-16T00:29:35-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/feed-extra/2026-12-15_viral-no-tengo-tiempo"
@@ -9115,8 +9133,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: no salió el 15/12 y hoy ya es 16/12. No se publica en otro día (las fechas impresas tienen que coincidir).",
+      "cuando": "2026-12-16T00:29:35-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
