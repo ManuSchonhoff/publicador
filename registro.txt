@@ -338,3 +338,8 @@
 2026-12-16 00:29 · 2026-12-15_h6 · historia · ERROR · no se publicó: no salió el 15/12 y hoy ya es 16/12. No se publica en otro día (las fechas impresas tienen que coincidir).
 2026-12-16 00:29 · 2026-12-15_viral-no-tengo-tiempo · carrusel · ERROR · no se publicó: no salió el 15/12 y hoy ya es 16/12. No se publica en otro día (las fechas impresas tienen que coincidir).
 2026-12-16 00:29 · 2026-12-15_h4 · historia · ERROR · no se publicó: no salió el 15/12 y hoy ya es 16/12. No se publica en otro día (las fechas impresas tienen que coincidir).
+2026-12-16 11:44 · 2026-12-16_viral-cual-es-la-planilla-buena · carrusel · ERROR · no se publicó: pasaron 194 min de la hora prevista (el máximo es 180).
+2026-12-16 11:44 · 2026-12-16_h1 · historia · ERROR · no se publicó: pasaron 184 min de la hora prevista (el máximo es 180).
+2026-12-16 11:44 · 2026-12-16_h5 · historia · ERROR · no se publicó: el posteo que anuncia ('2026-12-16_viral-cual-es-la-planilla-buena') está en error
+2026-12-16 11:45 · 2026-12-16_xpost-antes-de-prestar · carrusel · PUBLICADA · https://www.instagram.com/p/DhA2Tvxmx9A/ · publicada por el publicador
+2026-12-16 11:45 · 2026-12-16_h2 · historia · PUBLICADA · https://www.instagram.com/stories/trackearpro/4053478622447270111 · publicada por el publicador
