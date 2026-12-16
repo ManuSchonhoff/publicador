@@ -9311,8 +9311,11 @@
       "¿Mirás la ganancia del mes o solo la del día? La del mes Solo la del día Contestá en los comentarios.",
       "Guardalo para el cierre. 7 días gratis · link en el perfil Y mirá el día y el mes, con la misma cuenta."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 232 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-16T19:22:23-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/feed-extra/2026-12-16_viral-aguinaldos"
@@ -9326,8 +9329,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: pasaron 222 min de la hora prevista (el máximo es 180).",
+      "cuando": "2026-12-16T19:22:23-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -9344,8 +9350,11 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "error",
+    "resultado": {
+      "error": "no se publicó: el posteo que anuncia ('2026-12-16_viral-aguinaldos') está en error",
+      "cuando": "2026-12-16T19:22:23-03:00"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
@@ -9380,11 +9389,17 @@
       "¿Hiciste alguna vez esta cuenta con tus números? Sí, la hago No, nunca Contestá SÍ o NO en los comentarios.",
       "Probalo 7 días gratis. El link está en el perfil. 7 días gratis · link en el perfil La calculadora está en el link del perfil."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "17929870221443501",
+      "permalink": "https://www.instagram.com/p/DhByeRumryz/",
+      "publicado_en": "2026-12-16T20:31:15-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-16_viral-calculadora-de-la-web"
+    "origen": "2026-10-07/feed-extra/2026-12-16_viral-calculadora-de-la-web",
+    "contenedor": "17918886201665550"
   },
   {
     "id": "2026-12-16_h4",
@@ -9395,14 +9410,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18347267041277071",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4053747836458246925",
+      "publicado_en": "2026-12-16T20:40:32-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 4,
     "texto": "Nuevo en el perfil. ¿Cuánto ganaste hoy? Hacé la cuenta con tus números.. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-16_viral-calculadora-de-la-web"
+    "depende_de": "2026-12-16_viral-calculadora-de-la-web",
+    "contenedor": "17918886903665550"
   },
   {
     "id": "2026-12-17_viral-socio-saco-sin-avisar",

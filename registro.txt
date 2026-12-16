@@ -343,3 +343,8 @@
 2026-12-16 11:44 · 2026-12-16_h5 · historia · ERROR · no se publicó: el posteo que anuncia ('2026-12-16_viral-cual-es-la-planilla-buena') está en error
 2026-12-16 11:45 · 2026-12-16_xpost-antes-de-prestar · carrusel · PUBLICADA · https://www.instagram.com/p/DhA2Tvxmx9A/ · publicada por el publicador
 2026-12-16 11:45 · 2026-12-16_h2 · historia · PUBLICADA · https://www.instagram.com/stories/trackearpro/4053478622447270111 · publicada por el publicador
+2026-12-16 19:22 · 2026-12-16_viral-aguinaldos · carrusel · ERROR · no se publicó: pasaron 232 min de la hora prevista (el máximo es 180).
+2026-12-16 19:22 · 2026-12-16_h3 · historia · ERROR · no se publicó: pasaron 222 min de la hora prevista (el máximo es 180).
+2026-12-16 19:22 · 2026-12-16_h6 · historia · ERROR · no se publicó: el posteo que anuncia ('2026-12-16_viral-aguinaldos') está en error
+2026-12-16 20:31 · 2026-12-16_viral-calculadora-de-la-web · carrusel · PUBLICADA · https://www.instagram.com/p/DhByeRumryz/ · publicada por el publicador
+2026-12-16 20:40 · 2026-12-16_h4 · historia · PUBLICADA · https://www.instagram.com/stories/trackearpro/4053747836458246925 · publicada por el publicador
