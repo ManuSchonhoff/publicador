@@ -9452,11 +9452,17 @@
       "¿En tu casa los socios cargan sus retiros? Sí, siempre No, sacan y listo Contestá SÍ o NO en los comentarios.",
       "Mandáselo a tu socio. 7 días gratis · link en el perfil Y que cada retiro quede a nombre de quien lo hizo."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18127230524319525",
+      "permalink": "https://www.instagram.com/p/DhDE3l5lJ8f/",
+      "publicado_en": "2026-12-17T08:31:10-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-17_viral-socio-saco-sin-avisar"
+    "origen": "2026-10-07/feed-extra/2026-12-17_viral-socio-saco-sin-avisar",
+    "contenedor": "17918985681665550"
   },
   {
     "id": "2026-12-17_h1",
@@ -9467,14 +9473,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18131362477657084",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4054110225690807693",
+      "publicado_en": "2026-12-17T08:40:31-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 1,
     "texto": "Nuevo en el perfil. Un socio sacó US$ 2.000 y no avisó.. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-17_viral-socio-saco-sin-avisar"
+    "depende_de": "2026-12-17_viral-socio-saco-sin-avisar",
+    "contenedor": "17918986476665550"
   },
   {
     "id": "2026-12-17_h5",
@@ -9485,14 +9497,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18134997026485682",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4054150494909893690",
+      "publicado_en": "2026-12-17T10:00:32-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 5,
     "texto": "¿En tu casa los socios cargan sus retiros? Sí, siempre / No, sacan y listo. Contestá SÍ o NO en los comentarios.",
-    "depende_de": "2026-12-17_viral-socio-saco-sin-avisar"
+    "depende_de": "2026-12-17_viral-socio-saco-sin-avisar",
+    "contenedor": "17919000459665550"
   },
   {
     "id": "2026-12-17_xpost-desde-la-playa",
@@ -9519,11 +9537,17 @@
       "Placa con formato de post de X de @trackearpro: No tener que llamar a nadie para saberlo.",
       "Placa con formato de post de X de @trackearpro: En TrackeAR Pro lo ves desde el celular: la ganancia del día, el arqueo de cada caja firmado y lo que requiere atención. Probalo 7 días gratis: el link está en el perfil."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "17901957924614230",
+      "permalink": "https://www.instagram.com/p/DhDWAnlFK5Z/",
+      "publicado_en": "2026-12-17T11:01:02-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-17_xpost-desde-la-playa"
+    "origen": "2026-10-07/feed-extra/2026-12-17_xpost-desde-la-playa",
+    "contenedor": "17919008559665550"
   },
   {
     "id": "2026-12-17_h2",
@@ -9534,14 +9558,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18424401988084306",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4054185723582222549",
+      "publicado_en": "2026-12-17T11:10:32-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 2,
     "texto": "Nuevo en el perfil. Lo que el dueño de una casa de cambio quiere saber desde la playa. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-17_xpost-desde-la-playa"
+    "depende_de": "2026-12-17_xpost-desde-la-playa",
+    "contenedor": "17919010257665550"
   },
   {
     "id": "2026-12-17_viral-cajas-fin-de-ano",
