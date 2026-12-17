@@ -9687,11 +9687,17 @@
       "¿Sabés cuál fue tu mejor mes del año? Sí, lo sé No, tendría que mirar Contestá SÍ o NO en los comentarios.",
       "Mandáselo a tu socio. 7 días gratis · link en el perfil Y mirá cada mes, con la misma cuenta."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18401941390167037",
+      "permalink": "https://www.instagram.com/p/DhEXSNcD2Jz/",
+      "publicado_en": "2026-12-17T20:31:20-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-17_viral-el-ano-mes-por-mes"
+    "origen": "2026-10-07/feed-extra/2026-12-17_viral-el-ano-mes-por-mes",
+    "contenedor": "17919084465665550"
   },
   {
     "id": "2026-12-17_h4",
@@ -9702,13 +9708,19 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18070518599512203",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4054472612826264250",
+      "publicado_en": "2026-12-17T20:40:32-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 4,
     "texto": "Nuevo en el perfil. Se termina el año. ¿Cuánto ganaste, mes por mes?. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-17_viral-el-ano-mes-por-mes"
+    "depende_de": "2026-12-17_viral-el-ano-mes-por-mes",
+    "contenedor": "17919084861665550"
   }
 ]
