@@ -9600,11 +9600,17 @@
       "¿Vas a contar todas las cajas antes de fin de año? Sí, todas No, solo algunas Contestá SÍ o NO en los comentarios.",
       "Guardalo para el cierre. 7 días gratis · link en el perfil Y que cada arqueo quede firmado."
     ],
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18128693750473939",
+      "permalink": "https://www.instagram.com/p/DhD09E9Geqv/",
+      "publicado_en": "2026-12-17T15:31:23-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
-    "origen": "2026-10-07/feed-extra/2026-12-17_viral-cajas-fin-de-ano"
+    "origen": "2026-10-07/feed-extra/2026-12-17_viral-cajas-fin-de-ano",
+    "contenedor": "17919046071665550"
   },
   {
     "id": "2026-12-17_h3",
@@ -9615,14 +9621,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "18203084089392739",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4054321621313864973",
+      "publicado_en": "2026-12-17T15:40:34-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 3,
     "texto": "Nuevo en el perfil. Se termina el año. ¿Cuadran todas las cajas?. Miralo en el perfil de @trackearpro.",
-    "depende_de": "2026-12-17_viral-cajas-fin-de-ano"
+    "depende_de": "2026-12-17_viral-cajas-fin-de-ano",
+    "contenedor": "17919046932665550"
   },
   {
     "id": "2026-12-17_h6",
@@ -9633,14 +9645,20 @@
     ],
     "pie": "",
     "alt": "",
-    "estado": "aprobado",
-    "resultado": null,
+    "estado": "publicado",
+    "resultado": {
+      "ig_id": "17868533505695783",
+      "permalink": "https://www.instagram.com/stories/trackearpro/4054392086156377873",
+      "publicado_en": "2026-12-17T18:00:46-03:00",
+      "nota": "publicada por el publicador"
+    },
     "portada": null,
     "intentos": 0,
     "origen": "2026-10-07/historias-auto",
     "orden": 6,
     "texto": "¿Vas a contar todas las cajas antes de fin de año? Sí, todas / No, solo algunas. Contestá SÍ o NO en los comentarios.",
-    "depende_de": "2026-12-17_viral-cajas-fin-de-ano"
+    "depende_de": "2026-12-17_viral-cajas-fin-de-ano",
+    "contenedor": "17919062523665550"
   },
   {
     "id": "2026-12-17_viral-el-ano-mes-por-mes",
